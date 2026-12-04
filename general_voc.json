@@ -14397,5 +14397,213 @@
       }
     ],
     "date_added": "2026-11-28"
+  },
+  {
+    "concept": "Proximity",
+    "concept_thai": "ความใกล้ชิด",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "near",
+        "pos": "adjective/adverb",
+        "thai": "ใกล้",
+        "example": "The school is near my house.",
+        "example_thai": "โรงเรียนอยู่ใกล้บ้านของฉัน",
+        "explanation_thai": "คำพื้นฐานที่สุดเพื่อบ่งชี้ระยะห่างทางกายภาพ ใช้ในสถานการณ์ประจำวันธรรมดา ไม่มีความหมายลึกซึ้ง",
+        "synonyms_en": [
+          "close",
+          "nearby"
+        ],
+        "synonyms_thai": [
+          "ใกล้เคียง",
+          "ชิด"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "vicinity",
+        "pos": "noun",
+        "thai": "บริเวณใกล้เคียง",
+        "example": "There are several shops in the vicinity of the station.",
+        "example_thai": "มีร้านค้าหลายแห่งในบริเวณใกล้เคียงของสถานี",
+        "explanation_thai": "คำที่เป็นทางการมากกว่า ใช้เมื่อต้องการอธิบายพื้นที่โดยรอบ หรือเพื่อระบุสถานที่ที่กลุ่มของสิ่งของหรือคนอยู่รวมกัน มีลักษณะชี้ไปยังพื้นที่กว้างขึ้น",
+        "synonyms_en": [
+          "neighborhood",
+          "surroundings"
+        ],
+        "synonyms_thai": [
+          "พื้นที่โดยรอบ",
+          "ห้วง"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "contiguity",
+        "pos": "noun",
+        "thai": "สภาพติดกันหรือสัมผัสกัน",
+        "example": "The contiguity of the two countries created both opportunities and tensions.",
+        "example_thai": "ความติดกันของสองประเทศนี้สร้างโอกาสและความตึงเครียดทั้งสองอย่าง",
+        "explanation_thai": "คำเชิงคณิตศาสตร์และเทคนิคมากขึ้น ใช้บ่งชี้ถึงการสัมผัสกันโดยตรงหรือความติดต่อกันของสิ่งของ ไม่ใช่แค่ระยะห่าง แต่เป็นการเชื่อมโยงโดยตรง",
+        "synonyms_en": [
+          "adjacency",
+          "juxtaposition"
+        ],
+        "synonyms_thai": [
+          "ความติดต่อกัน",
+          "การวางขนานกัน"
+        ]
+      },
+      {
+        "cefr": "C2",
+        "word": "propinquity",
+        "pos": "noun",
+        "thai": "ความใกล้ชิด, การเกี่ยวข้องสัมพันธ์อันใกล้",
+        "example": "The propinquity of their opinions on literature suggested a deep intellectual kinship.",
+        "example_thai": "ความใกล้ชิดของความเห็นของพวกเขาเกี่ยวกับวรรณกรรมบ่งชี้ถึงความสัมพันธ์ทางปัญญาที่ลึกซึ้ง",
+        "explanation_thai": "คำโบราณและสวยงามที่ใช้ในวรรณคดี บทความวิชาการ ใช้บ่งชี้ทั้งความใกล้กายภาพและความใกล้ชิดทางจิตใจหรือสัมพันธ์ ให้ความรู้สึกเป็นทางการและสูงส่ง",
+        "synonyms_en": [
+          "proximity",
+          "nearness"
+        ],
+        "synonyms_thai": [
+          "ความเกี่ยวข้อง",
+          "ความสนิทสนม"
+        ]
+      }
+    ],
+    "date_added": "2026-12-04"
+  },
+  {
+    "concept": "Forbearance",
+    "concept_thai": "ความอดทน",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "patience",
+        "pos": "noun",
+        "thai": "ความอดทน, ความทน",
+        "example": "You need patience to learn a new language.",
+        "example_thai": "คุณต้องมีความอดทนเพื่อเรียนรู้ภาษาใหม่",
+        "explanation_thai": "คำเบื้องต้นที่สุดหลังระดับ A1 ใช้บ่งชี้ความสามารถรอและทนต่อความล้นหลาม ใช้ในบริบทประจำวัน",
+        "synonyms_en": [
+          "tolerance",
+          "endurance"
+        ],
+        "synonyms_thai": [
+          "ความทน",
+          "ความคงทน"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "forbearance",
+        "pos": "noun",
+        "thai": "ความอดทน, การหลีกเลี่ยงการลงโทษ",
+        "example": "The teacher showed great forbearance when dealing with the difficult student.",
+        "example_thai": "ครูแสดงให้เห็นถึงความอดทนอย่างมากเมื่อต้องจัดการกับนักเรียนคนที่ยุ่ง",
+        "explanation_thai": "คำทางการมากกว่า 'patience' บ่งชี้ถึงการหลีกเลี่ยงจากการลงโทษหรือการบีบคั้น แม้ว่าจะมีสิทธิที่จะทำได้ เน้นถึงการยับยั้งตัวเองและความเมตตา",
+        "synonyms_en": [
+          "restraint",
+          "clemency"
+        ],
+        "synonyms_thai": [
+          "การยับยั้ง",
+          "ความเมตตา"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "long-suffering",
+        "pos": "adjective",
+        "thai": "ทนได้นาน, อดทนมายาวนาน",
+        "example": "Her long-suffering nature earned the respect of her family.",
+        "example_thai": "ธรรมชาติของเธอที่ทนได้นานได้รับความเคารพจากครอบครัว",
+        "explanation_thai": "คำที่บ่งชี้ถึงการอดทนเป็นเวลานาน หรือคุณลักษณะของบุคคลที่ทนต่อความทุกข์ได้มากมาย ใช้ในบริบทวรรณคดีหรือการบรรยายบุคคลที่มีความยิ่งใหญ่",
+        "synonyms_en": [
+          "patient",
+          "uncomplaining"
+        ],
+        "synonyms_thai": [
+          "อดทน",
+          "ไม่บ่นเสียดสี"
+        ]
+      }
+    ],
+    "date_added": "2026-12-04"
+  },
+  {
+    "concept": "Circumlocution",
+    "concept_thai": "การพูดยาวยืนเพื่อหลีกเลี่ยงคำตรงไป",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "roundabout",
+        "pos": "adjective",
+        "thai": "เอียงเบนไปทีละนิด",
+        "example": "He took a roundabout way to explain his point.",
+        "example_thai": "เขาอธิบายประเด็นของเขาในทางเอียงเบน",
+        "explanation_thai": "คำที่บ่งบอกถึงการพูดหรือการทำงานที่ไม่ตรงไปตรงมา",
+        "synonyms_en": [
+          "indirect",
+          "circuitous"
+        ],
+        "synonyms_thai": [
+          "ไม่ตรง",
+          "เวียนไปมา"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "verbose",
+        "pos": "adjective",
+        "thai": "พูดมากเกินไป",
+        "example": "His verbose explanation confused the audience.",
+        "example_thai": "การอธิบายที่พูดมากเกินไปของเขาทำให้ผู้ชมสับสน",
+        "explanation_thai": "คำที่บ่งบอกถึงการใช้คำมากเกินความจำเป็น",
+        "synonyms_en": [
+          "wordy",
+          "prolix"
+        ],
+        "synonyms_thai": [
+          "พูดเยอะ",
+          "คำพูดมากมาย"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "circumlocution",
+        "pos": "noun",
+        "thai": "การพูดยาวยืนเพื่อหลีกเลี่ยงคำตรงไป",
+        "example": "She used circumlocution to avoid saying the unpleasant truth.",
+        "example_thai": "เธอใช้การพูดยาวยืนเพื่อหลีกเลี่ยงการกล่าวความจริงที่ไม่เป็นที่พึงพอใจ",
+        "explanation_thai": "คำนามที่บ่งบอกถึงการพูดมากมายแต่ไม่ตรงไปตรงมา เพื่อหลีกเลี่ยงการพูดคำที่ตรงไป",
+        "synonyms_en": [
+          "periphrasis",
+          "discursiveness"
+        ],
+        "synonyms_thai": [
+          "การพูดบ้าน",
+          "การเคลื่อนหนีเลี่ยง"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "periphrasis",
+        "pos": "noun",
+        "thai": "การใช้วลีหลายคำแทนคำเดียว",
+        "example": "The poet employed periphrasis to create a more artistic expression.",
+        "example_thai": "กวีใช้การพูดยาวยืนเพื่อสร้างการแสดงออกที่มีศิลปะมากขึ้น",
+        "explanation_thai": "คำที่มีความเป็นทางการและใช้ในบริบทวรรณกรรมหรือการวิเคราะห์ภาษา เน้นเรื่องการใช้หลายคำแทนคำเดียว",
+        "synonyms_en": [
+          "circumlocution",
+          "roundabout expression"
+        ],
+        "synonyms_thai": [
+          "การพูดบ้าน",
+          "วลีทดแทน"
+        ]
+      }
+    ],
+    "date_added": "2026-12-04"
   }
 ]
