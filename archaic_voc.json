@@ -2165,5 +2165,192 @@
     "example_thai": "ถือเป็นสัญลักษณ์แห่งผู้นำวิญญาณ",
     "source": "elden_ring.json",
     "date_added": "2026-11-28"
+  },
+  {
+    "word": "etched",
+    "pos": "verb (past participle)",
+    "is_from_source": true,
+    "thai": "สลัก",
+    "modern_replacement": "engraved, carved",
+    "example": "it is etched in gold",
+    "example_thai": "สลักสีทอง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "pledge",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "สาบาน",
+    "modern_replacement": "vow, swear",
+    "example": "pledge your resolve",
+    "example_thai": "สาบานจิตมั่น",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "invoked",
+    "pos": "verb (past tense)",
+    "is_from_source": true,
+    "thai": "บันดาล",
+    "modern_replacement": "provoked, incurred",
+    "example": "the Nox invoked the ire of the Greater Will",
+    "example_thai": "พระมหาประสงค์บันดาลโทสะ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "eternal",
+    "pos": "adjective",
+    "is_from_source": true,
+    "thai": "นิรันดร์",
+    "modern_replacement": "endless, perpetual, everlasting",
+    "example": "in eternal anticipation of their liege",
+    "example_thai": "เฝ้ารอไปชั่วนิรันดร์อยู่ใต้ผืนฟ้าราตรีกลวงเปล่า",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "secreted",
+    "pos": "verb (past participle)",
+    "is_from_source": true,
+    "thai": "หยด",
+    "modern_replacement": "exuded, produced, emitted",
+    "example": "a rich poison is secreted from within",
+    "example_thai": "หยดพิษเข้มข้นจากภายใน",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "inflict",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "ติด",
+    "modern_replacement": "impose, deal, cause",
+    "example": "Throw at enemies to inflict heavy magic damage",
+    "example_thai": "เพื่อสร้างความเสียหายพลังเวทรุนแรง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "heretical",
+    "pos": "adjective",
+    "is_from_source": true,
+    "thai": "นอกรีต",
+    "modern_replacement": "unorthodox, heterodox, rebellious",
+    "example": "a sign of a heretical practitioner",
+    "example_thai": "หมวกปลายแหลมแสดงถึงจอมเวทนอกรีต",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "detachment",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "เลื่อนลอย",
+    "modern_replacement": "aloofness, indifference, remoteness",
+    "example": "behaving with utter detachment",
+    "example_thai": "ใช้ชีวิตอย่างเลื่อนลอย",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "engulfs",
+    "pos": "verb (present tense)",
+    "is_from_source": true,
+    "thai": "หุ้ม",
+    "modern_replacement": "envelops, wraps, surrounds",
+    "example": "Engulfs armament held in the right hand with black flame",
+    "example_thai": "หุ้มอาวุธมือขวาด้วยเพลิงทมิฬ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "weighty",
+    "pos": "adjective",
+    "is_from_source": true,
+    "thai": "หนัก",
+    "modern_replacement": "heavy, substantial, significant",
+    "example": "Black flame is weighty",
+    "example_thai": "เพลิงทมิฬคือเพลิงหนัก",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "counsel",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "ช่วยเหลือ",
+    "modern_replacement": "advise",
+    "example": "So that one day, if a Tarnished of the Roundtable Hold should become Elden Lord, I might counsel them",
+    "example_thai": "เผื่อว่าสักวันหนึ่ง ใครสักคนในโต๊ะกลมได้เถลิงขึ้นเป็นราชาแห่งเอลเดน เราจะคอยช่วยเหลือ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "dwells",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "สถิตอยู่",
+    "modern_replacement": "resides",
+    "example": "Grace that dwells within the inhabitants of the Lands Between; the lingering residue of gold.",
+    "example_thai": "เศษเสี้ยวสีทองของพรที่สถิตอยู่ / กับผู้คนในดินแดนมัชฌิมา",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "craft",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "สร้าง",
+    "modern_replacement": "make",
+    "example": "The Empyrean Miquella crafted a needle to resist the influence of outer gods.",
+    "example_thai": "มนุษย์เทพมิเคล่าสร้างเข็มขึ้น",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "succinctly",
+    "pos": "adverb",
+    "is_from_source": true,
+    "thai": "อย่างย่อ",
+    "modern_replacement": "concisely",
+    "example": "Note written by a nomadic merchant succinctly detailing knowledge acquired.",
+    "example_thai": "บันทึกของพ่อค้าชนเผ่าเร่ร่อน / บันทึกข้อมูลอย่างย่อ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "rejoice",
+    "pos": "verb",
+    "is_from_source": false,
+    "thai": "ชื่นชม",
+    "modern_replacement": "delight",
+    "example": "Those who rejoice in the grace of the Erdtree shall find eternal blessing.",
+    "example_thai": "ผู้ที่ชื่นชมพระเมตตาแห่งพฤกษาทอง จะได้พรแสนนิรันดร์",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "beget",
+    "pos": "verb",
+    "is_from_source": false,
+    "thai": "ก่อให้เกิด",
+    "modern_replacement": "produce",
+    "example": "From the shattering came wars that did beget suffering upon the land.",
+    "example_thai": "จากการแตกสลายเกิดสงครามที่ก่อให้เกิดความทุกข์แก่แผ่นดิน",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "word": "behoove",
+    "pos": "verb",
+    "is_from_source": false,
+    "thai": "ควรแก่",
+    "modern_replacement": "befit",
+    "example": "It would behoove a true Tarnished to seek the Elden Ring with unwavering purpose.",
+    "example_thai": "ผู้ที่สูญหายควรแก่ที่จะแสวงหาเอลเดนริงด้วยจิตสำนึกที่มั่นคง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
   }
 ]
