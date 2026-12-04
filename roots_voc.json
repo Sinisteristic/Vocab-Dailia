@@ -1606,5 +1606,200 @@
     "explanation_thai": "ชื่อ Rune มาจากตัวอักษรโบราณเจอร์แมนิก/นอร์สที่เรียกว่า 'runar' ซึ่งแปลว่า 'สิ่งลับลึก' และใช้ในการเขียนบนหินและโลหะ ในบริบทของเกมเอลเดนริง รูนเป็นสัญลักษณ์ของพลังวิเศษและพัฒนาการของตัวละคร ชื่อนี้สะท้อนความปกครองและการเข้าถึงพลังที่ลึกลับจากสมัยโบราณ",
     "source": "elden_ring.json",
     "date_added": "2026-11-28"
+  },
+  {
+    "name": "Bloody Slash",
+    "thai_meaning": "ฟาดฟันโลหิต",
+    "thai_transliteration": "โลหิตฟาดฟัน",
+    "components": [
+      {
+        "part": "Bloody",
+        "language": "English (from Old English blōdig)",
+        "meaning_thai": "เกี่ยวกับเลือด, โลหิต"
+      },
+      {
+        "part": "Slash",
+        "language": "English (from Norse slá)",
+        "meaning_thai": "ฟาดฟัน, หั่น, บาดแผล"
+      }
+    ],
+    "explanation_thai": "ส่วน \"Bloody\" มาจากศัพท์อังกฤษโบราณแสดงความเกี่ยวข้องกับเลือด ส่วน \"Slash\" มาจากรากเยอรมันิกแสดงการเฉือนแบบรุนแรง ผนวกกันเป็นชื่อทักษะที่ใช้เลือดตัวเองเป็นตัวกลางในการโจมตี สะท้อนลักษณะของ \"ราชาโลหิต\" ที่ใช้พลังเลือดเป็นแหล่งอำนาจ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Golden Order Fundamentalist",
+    "thai_meaning": "ผู้ถือศาสนายึดมั่นบัญญัติทองสายดั้งเดิม",
+    "thai_transliteration": "บัญญัติทองสายดั้งเดิม",
+    "components": [
+      {
+        "part": "Golden",
+        "language": "English (from Old English geolde, from Proto-Germanic *gulta-)",
+        "meaning_thai": "สีทอง, ที่เป็นทองคำ"
+      },
+      {
+        "part": "Order",
+        "language": "Latin ordo",
+        "meaning_thai": "บัญญัติ, ระเบียบ, ลำดับ"
+      },
+      {
+        "part": "Fundamental",
+        "language": "Latin fundamentum (from fundus)",
+        "meaning_thai": "ดั้งเดิม, ฐานรากพื้นฐาน, เนื้อแท้"
+      }
+    ],
+    "explanation_thai": "\"Golden\" แสดงถึงสีทอง (เครื่องหมายของพฤกษาทอง) \"Order\" จากละติน ordo หมายถึงบัญญัติหรือระบบศาสตร์ \"Fundamentalist\" จากละติน fundamentum แสดงผู้ถือมั่นในสายการสอนดั้งเดิม ชื่อนี้สะท้อนสำนักแบบเรียนที่ศึกษาหลักการพื้นฐานของบัญญัติทองในอดีตวิเศษ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Pumpkin Head",
+    "thai_meaning": "หัวฟักทอง",
+    "thai_transliteration": "หัวฟักทอง",
+    "components": [
+      {
+        "part": "Pumpkin",
+        "language": "English (from Proto-Indo-European *pek- via Greek pepon and French pompon)",
+        "meaning_thai": "ฟักทอง, ผลไม้เมล็ดใหญ่สีส้ม"
+      },
+      {
+        "part": "Head",
+        "language": "Old English hēafod",
+        "meaning_thai": "หัว, ศีรษะ"
+      }
+    ],
+    "explanation_thai": "\"Pumpkin\" มาจากศัพท์ที่อ้างอิงถึงผลไม้ทรงกลมสีส้ม \"Head\" จากศัพท์อังกฤษโบราณแสดงส่วนสูงสุดของกาย รวมกันเป็นชื่อแสดงทหารคลั่งที่สวมหมวกเกราะรูปฟักทองขนาดใหญ่",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Glintstone Cometshard",
+    "thai_meaning": "เศษดาวหางหินจรัส",
+    "thai_transliteration": "ดาวหางหินจรัส",
+    "components": [
+      {
+        "part": "Glint",
+        "language": "English (from Middle English glenten, from Old Norse glotta)",
+        "meaning_thai": "เงาวาว, แสงจ้า, บิ่นแสง"
+      },
+      {
+        "part": "Stone",
+        "language": "Old English stān",
+        "meaning_thai": "หิน, หินประเภทหนึ่ง"
+      },
+      {
+        "part": "Comet",
+        "language": "Greek kometes (from komē 'hair')",
+        "meaning_thai": "ดาวหาง, ดาวหรั่งไหม"
+      },
+      {
+        "part": "Shard",
+        "language": "English (from Old English sceard 'cleft')",
+        "meaning_thai": "เศษ, เศษส่วน, ชิ้นเล็ก"
+      }
+    ],
+    "explanation_thai": "\"Glintstone\" รวมกันแสดงหินที่เมืองวาวเหมือนดาว \"Comet\" จากกรีก kometes (ดาวหาง) \"Shard\" แสดงเศษหรือส่วนเล็ก รวมเป็นชื่อคาถาที่เปล่งแสงสว่างเหมือนเศษดาวหางตกลงมา",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Star Shower",
+    "thai_meaning": "ฝนดาว",
+    "thai_transliteration": "ฝนดาวตก",
+    "components": [
+      {
+        "part": "Star",
+        "language": "Old English steorra",
+        "meaning_thai": "ดาวตรึงฟ้า, ดวงดาว"
+      },
+      {
+        "part": "Shower",
+        "language": "Old English scūr",
+        "meaning_thai": "ฝน, ซัดลงมาหลายๆ ครั้ง"
+      }
+    ],
+    "explanation_thai": "\"Star\" จากศัพท์อังกฤษโบราณแสดงดาว \"Shower\" แสดงฝนหรือสิ่งที่โปรยลงมา รวมกันเป็นชื่อคาถาที่ดาวตกลงมาเหมือนฝนแสงสำริดหลายๆ แสงพร้อมกัน",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Ancestral Followers",
+    "thai_meaning": "ผู้ติดตามภูตบรรพบุรุษ",
+    "thai_transliteration": "ชนเผ่าภูตบรรพบุรุษ",
+    "components": [
+      {
+        "part": "Ancestral",
+        "language": "Latin antecessor (from ante 'before' + cedere 'to go')",
+        "meaning_thai": "เกี่ยวกับบรรพบุรุษ, บรรพสิ่ง, ล้ำสมัย"
+      },
+      {
+        "part": "Followers",
+        "language": "Old English folgere (from folgian 'to follow')",
+        "meaning_thai": "ผู้ติดตาม, สมาชิก, ลูกน้อง"
+      }
+    ],
+    "explanation_thai": "\"Ancestral\" จากละติน antecessor แสดงบรรพสิ่งโบราณ \"Followers\" จากศัพท์อังกฤษโบราณแสดงผู้ติดตาม รวมกันสะท้อนกลุ่มมนุษย์ที่นับถือบรรพบุรุษและเชื่อว่าสามารถกลายเป็นภูตบรรพบุรุษได้",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Church Confessors",
+    "thai_meaning": "ผู้ส่งสารของโบสถ์",
+    "thai_transliteration": "ผู้ส่งสารจากโบสถ์",
+    "components": [
+      {
+        "part": "Church",
+        "language": "Greek kyriakē (from kyrios 'lord')",
+        "meaning_thai": "โบสถ์, ศาสนสถาน, สถานที่บูชา"
+      },
+      {
+        "part": "Confessor",
+        "language": "Latin confessarius (from confiteri 'to confess')",
+        "meaning_thai": "ผู้ส่งสาร, ผู้ประกาศ, ผู้บอกความจริง"
+      }
+    ],
+    "explanation_thai": "\"Church\" จากกรีก kyriakē แสดงสถานศาสนา \"Confessor\" จากละติน confessarius แสดงผู้ประกาศหรือผู้ส่งสาร รวมกันแสดงกลุ่มทหารศาสนาที่ประกาศศาสนายึดมั่นในคำสอนของ \"ทวิองคุลี\"",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Grave Glovewort",
+    "thai_meaning": "ดอกระฆังแก้วของสุสาน",
+    "thai_transliteration": "ดอกระฆังแก้วสุสาน",
+    "components": [
+      {
+        "part": "Grave",
+        "language": "Old English græf",
+        "meaning_thai": "สุสาน, หลุมศพ, บ่อที่ขุด"
+      },
+      {
+        "part": "Glovewort",
+        "language": "English (from glove + wort, where wort from Old English wyrt 'plant')",
+        "meaning_thai": "พืชชนิดหนึ่ง, ต้นไม้สูงเล็กน้อย"
+      }
+    ],
+    "explanation_thai": "\"Grave\" จากศัพท์อังกฤษโบราณแสดงสุสานหรือสถานที่ศพ \"Glovewort\" ประกอบจากคำว่า glove (ถุงมือ) และ wort (พืช) สะท้อนลักษณะดอกไม้นี้ที่โตในสุสาน ใช้ในการสร้างทักษะเสริมวิญญาณ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
+  },
+  {
+    "name": "Scorpion Charm",
+    "thai_meaning": "เครื่องรางแมงป่อง",
+    "thai_transliteration": "ตรามงป่อง",
+    "components": [
+      {
+        "part": "Scorpion",
+        "language": "Greek skorpios (from Hebrew 'aqrab)",
+        "meaning_thai": "แมงป่อง, สัตว์มีเขากระทิง"
+      },
+      {
+        "part": "Charm",
+        "language": "Latin carmen (from canere 'to sing')",
+        "meaning_thai": "เครื่องรางเสน่ห์, วิ주ยาพ, ของศักดิ์สิทธิ์"
+      }
+    ],
+    "explanation_thai": "\"Scorpion\" จากกรีก skorpios แสดงแมงป่อง (ตัวแทนของการโจมตีอย่างเงียบ) \"Charm\" จากละติน carmen แสดงเครื่องรางเสน่ห์ รวมกันสะท้อนเครื่องรางของมือลอบสังหารที่เลียนแบบแมงป่องคว้าหัวใจด้วยแสงศักดิ์สิทธิ์",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-04"
   }
 ]
