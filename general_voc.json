@@ -14605,5 +14605,712 @@
       }
     ],
     "date_added": "2026-12-04"
+  },
+  {
+    "concept": "Spontaneity",
+    "concept_thai": "ความเป็นธรรมชาติ, การกระทำโดยอิสระ",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "natural",
+        "pos": "adjective",
+        "thai": "เป็นธรรมชาติ, ตามธรรมชาติ",
+        "example": "Her natural smile made everyone feel comfortable.",
+        "example_thai": "รอยยิ้มเป็นธรรมชาติของเธอทำให้ทุกคนรู้สึกสบายใจ",
+        "explanation_thai": "คำพื้นฐานที่ใช้บรรยายสิ่งที่เกิดขึ้นเองตามธรรมชาติ ไม่มีการบังคับหรือวางแผน",
+        "synonyms_en": [
+          "genuine",
+          "unforced"
+        ],
+        "synonyms_thai": [
+          "แท้จริง",
+          "ตามธรรมชาติ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "spontaneous",
+        "pos": "adjective",
+        "thai": "เป็นเพราะความปรารถนาเองๆ, ไม่ได้วางแผน",
+        "example": "Their spontaneous decision to travel led to an unexpected adventure.",
+        "example_thai": "การตัดสินใจไป travel โดยไม่วางแผนของพวกเขานั้นนำไปสู่การผจญภัยที่ไม่คาดคิด",
+        "explanation_thai": "คำที่เฉพาะเจาะจงมากขึ้น ใช้เมื่อพูดถึงการกระทำที่เกิดขึ้นเองโดยไม่มีการวางแผนล่วงหน้า",
+        "synonyms_en": [
+          "impulsive",
+          "unplanned",
+          "instinctive"
+        ],
+        "synonyms_thai": [
+          "ไม่มีแผน",
+          "เพราะชั่วใจ"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "spontaneity",
+        "pos": "noun",
+        "thai": "ความเป็นธรรมชาติอย่างสมบูรณ์, การเลือกอย่างอิสระ",
+        "example": "The spontaneity of his creative process amazed his colleagues.",
+        "example_thai": "ความธรรมชาติของกระบวนการสร้างสรรค์ของเขาทำให้ผู้ร่วมงานของเขาประหลาดใจ",
+        "explanation_thai": "คำระดับสูงที่ใช้เมื่อต้องการอ้างถึงคุณสมบัติหรือลักษณะเฉพาะของการกระทำโดยธรรมชาติ",
+        "synonyms_en": [
+          "impulsiveness",
+          "naturalness",
+          "instinctiveness"
+        ],
+        "synonyms_thai": [
+          "ความเป็นธรรมชาติ",
+          "ความปรารถนาเองๆ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Incompetence",
+    "concept_thai": "ความไม่สามารถ, ความไม่เพียงพอในทักษะ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "unable",
+        "pos": "adjective",
+        "thai": "ไม่สามารถ, ไม่อาจ",
+        "example": "He was unable to complete the task on time.",
+        "example_thai": "เขาไม่สามารถทำงานให้เสร็จทันเวลา",
+        "explanation_thai": "คำพื้นฐานที่สุด ใช้เมื่อไม่สามารถทำสิ่งใดสิ่งหนึ่งได้ ไม่ว่าเหตุผลจะเป็นเพราะอะไร",
+        "synonyms_en": [
+          "incapable",
+          "powerless"
+        ],
+        "synonyms_thai": [
+          "ไม่อาจ",
+          "ไม่สามารถ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "incompetent",
+        "pos": "adjective",
+        "thai": "ไม่มีความสามารถ, ไม่เชี่ยวชาญ",
+        "example": "The incompetent manager failed to lead the team effectively.",
+        "example_thai": "ผู้จัดการที่ไม่มีความสามารถไม่สามารถนำทีมได้อย่างมีประสิทธิภาพ",
+        "explanation_thai": "คำที่มีความชัดเจนและเฉพาะเจาะจงมากขึ้น บ่งบอกว่าบุคคลขาดทักษะหรือความรู้ที่จำเป็นสำหรับงาน",
+        "synonyms_en": [
+          "incapable",
+          "unskilled",
+          "unqualified"
+        ],
+        "synonyms_thai": [
+          "ไม่มีทักษะ",
+          "ไม่เชี่ยวชาญ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "incompetence",
+        "pos": "noun",
+        "thai": "ความไม่เพียงพอในทักษะ, ความไม่สามารถ",
+        "example": "His incompetence in handling the project led to its failure.",
+        "example_thai": "ความไม่เพียงพอในทักษะของเขาในการจัดการโครงการนั้นนำไปสู่ความล้มเหลว",
+        "explanation_thai": "คำนามที่ใช้เมื่อต้องการอ้างถึงสถานะของการไม่มีความสามารถเป็นคุณสมบัติอย่างเป็นทางการ",
+        "synonyms_en": [
+          "inadequacy",
+          "ineptitude",
+          "lack of skill"
+        ],
+        "synonyms_thai": [
+          "ความไม่เพียงพอ",
+          "ความไม่เชี่ยวชาญ"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "ineptitude",
+        "pos": "noun",
+        "thai": "ความไม่เหมาะสม, ความไม่มีทักษะอย่างสำคัญ",
+        "example": "The team's ineptitude was evident in every aspect of the project.",
+        "example_thai": "ความไม่มีทักษะของทีมนั้นชัดเจนในทุกด้านของโครงการ",
+        "explanation_thai": "คำระดับสูงที่มีความเป็นทางการมากขึ้น บ่งบอกถึงความไม่เหมาะสมและการขาดทักษะอย่างสำคัญ",
+        "synonyms_en": [
+          "incompetence",
+          "clumsiness",
+          "awkwardness"
+        ],
+        "synonyms_thai": [
+          "ความไม่เพียงพอ",
+          "ความไม่เชี่ยวชาญ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Resourcefulness",
+    "concept_thai": "ความสามารถในการหาวิธีแก้ปัญหา, ความเก่งปฏิภาณฑ์",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "clever",
+        "pos": "adjective",
+        "thai": "ฉลาด, มีไหวพริบ",
+        "example": "He came up with a clever solution to the problem.",
+        "example_thai": "เขาคิดหาวิธีแก้ปัญหาที่ฉลาด",
+        "explanation_thai": "คำพื้นฐานที่ใช้บ่งบอกว่าบุคคลมีสติปัญญาและอัตปัญญา สามารถคิดแบบปฏิภาณฑ์ได้",
+        "synonyms_en": [
+          "smart",
+          "intelligent",
+          "bright"
+        ],
+        "synonyms_thai": [
+          "อัตปัญญา",
+          "มีสติปัญญา"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "resourceful",
+        "pos": "adjective",
+        "thai": "สามารถหาวิธีแก้ปัญหา, มีความคิดสร้างสรรค์",
+        "example": "She was resourceful enough to fix the car with limited tools.",
+        "example_thai": "เธอมีความสามารถในการซ่อมรถด้วยเครื่องมือที่จำกัด",
+        "explanation_thai": "คำที่เฉพาะเจาะจงมากขึ้น บ่งบอกถึงความสามารถในการใช้ความคิดสร้างสรรค์และทรัพยากรที่มีอยู่",
+        "synonyms_en": [
+          "capable",
+          "inventive",
+          "enterprising"
+        ],
+        "synonyms_thai": [
+          "สามารถ",
+          "มีความคิดสร้างสรรค์"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "resourcefulness",
+        "pos": "noun",
+        "thai": "ความสามารถในการหาวิธีแก้ปัญหา, ความเก่งปฏิภาณฑ์",
+        "example": "Her resourcefulness in difficult situations impressed everyone.",
+        "example_thai": "ความสามารถของเธอในการหาวิธีแก้ปัญหาในสถานการณ์ยาก ทำให้ทุกคนประทับใจ",
+        "explanation_thai": "คำระดับสูงที่ใช้เมื่อต้องการอ้างถึงคุณสมบัติหรือทักษะของการสามารถหาวิธีแก้ปัญหาอย่างเป็นทางการ",
+        "synonyms_en": [
+          "ingenuity",
+          "enterprise",
+          "capability"
+        ],
+        "synonyms_thai": [
+          "ความเก่งปฏิภาณฑ์",
+          "ความสามารถ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Excess",
+    "concept_thai": "ความมากเกินไป",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "too much",
+        "pos": "phrase",
+        "thai": "มากเกินไป",
+        "example": "She drinks too much coffee.",
+        "example_thai": "เธอดื่มกาแฟมากเกินไป",
+        "explanation_thai": "สำนวนพื้นฐานที่สุด ใช้บ่อยในการพูดคุยทั่วไป หมายถึงปริมาณที่เกินความเหมาะสม",
+        "synonyms_en": [
+          "excessive",
+          "over"
+        ],
+        "synonyms_thai": [
+          "เกินขนาด",
+          "ส่วนเกิน"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "excess",
+        "pos": "noun/adjective",
+        "thai": "ส่วนเกิน, เกินพอ",
+        "example": "He has an excess of confidence.",
+        "example_thai": "เขามีความมั่นใจเกินพอ",
+        "explanation_thai": "คำที่เป็นทางการมากกว่า 'too much' ใช้ในบริบทเป็นทางการและวิชาการ หมายถึงปริมาณที่เกินจำเป็น",
+        "synonyms_en": [
+          "surplus",
+          "overabundance"
+        ],
+        "synonyms_thai": [
+          "ส่วนเหลือ",
+          "ความมากมายเกินพอ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "intemperance",
+        "pos": "noun",
+        "thai": "การไม่มีสติตัวเอง, การขาดการปกครองตนเอง",
+        "example": "His intemperance in eating caused health problems.",
+        "example_thai": "การขาดการปกครองตนเองในการกินของเขาทำให้เกิดปัญหาสุขภาพ",
+        "explanation_thai": "คำที่มีความเป็นทางการและเชิงศีลธรรมมากขึ้น หมายถึงการไม่มีความวินัยและควบคุมตนเองอย่างไม่เหมาะสม",
+        "synonyms_en": [
+          "immoderation",
+          "lack of restraint"
+        ],
+        "synonyms_thai": [
+          "การไม่มีสติตัวเอง",
+          "การขาดการหักห้ามตนเอง"
+        ]
+      },
+      {
+        "cefr": "C2",
+        "word": "immoderancy",
+        "pos": "noun",
+        "thai": "ความไม่พอประมาณ, การละเมิดสัดส่วน",
+        "example": "The artist's immoderancy in his use of color created a vivid yet chaotic composition.",
+        "example_thai": "ความไม่พอประมาณของศิลปินในการใช้สีสร้างสรรค์ชิ้นงานที่มีชีวิตชีวาแต่วุ่นวายไปพร้อมกัน",
+        "explanation_thai": "คำที่หายากและลึกซึ้ง ใช้ในวรรณกรรมและการวิพากษ์ศิลป์ หมายถึงการที่ขาดจุดสมดุลและอัตราส่วนที่เหมาะสม",
+        "synonyms_en": [
+          "disproportionality",
+          "inordinateness"
+        ],
+        "synonyms_thai": [
+          "ความไม่สมดุล",
+          "ความไม่เหมาะสม"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Difficulty",
+    "concept_thai": "ความยากลำบาก",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "hard",
+        "pos": "adjective",
+        "thai": "ยาก, ลำบาก",
+        "example": "This math problem is hard.",
+        "example_thai": "ปัญหาคณิตศาสตร์นี้ยาก",
+        "explanation_thai": "คำพื้นฐานที่ใช้บ่อยที่สุด เข้าใจง่าย หมายถึงสิ่งที่ต้องใช้ความพยายาม",
+        "synonyms_en": [
+          "difficult",
+          "tough"
+        ],
+        "synonyms_thai": [
+          "ยาก",
+          "เข้าใจยาก"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "difficulty",
+        "pos": "noun",
+        "thai": "ความยากลำบาก, ปัญหา",
+        "example": "She faced difficulties in learning English.",
+        "example_thai": "เธอเผชิญกับความยากลำบากในการเรียนภาษาอังกฤษ",
+        "explanation_thai": "คำนามที่ทำให้การพูดเป็นทางการมากขึ้น ใช้เมื่อต้องการอธิบายสิ่งกีดขวางหรือสถานการณ์ที่เข้าใจยาก",
+        "synonyms_en": [
+          "hardship",
+          "obstacle"
+        ],
+        "synonyms_thai": [
+          "ปัญหา",
+          "อุปสรรค"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "predicament",
+        "pos": "noun",
+        "thai": "สภาวะวิกฤต, จำนวนสถานการณ์ที่ยากลำบาก",
+        "example": "He found himself in a terrible predicament.",
+        "example_thai": "เขาพบว่าตัวเองอยู่ในสถานการณ์ที่เลวร้ายมาก",
+        "explanation_thai": "คำที่ระบุถึงสถานการณ์ที่ซับซ้อนและยุ่งยากเป็นพิเศษ มีนัยว่าต้องใช้ความคิดเพื่อแก้ไข",
+        "synonyms_en": [
+          "dilemma",
+          "quandary"
+        ],
+        "synonyms_thai": [
+          "ล้ำเบ้อ",
+          "สภาวะวิกฤต"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "exigency",
+        "pos": "noun",
+        "thai": "ความจำเป็นเร่งด่วน, ความต้องการอย่างเร่าศูนย์",
+        "example": "The exigencies of war forced them to make difficult decisions.",
+        "example_thai": "ความต้องการอย่างเร่าศูนย์ของสงคราม บังคับให้พวกเขาตัดสินใจอย่างยากลำบาก",
+        "explanation_thai": "คำที่ระบุถึงความต้องการฉุกเฉิน หรือสถานการณ์ที่เร่งด่วน ซึ่งไม่มีทางเลือก",
+        "synonyms_en": [
+          "urgency",
+          "necessity"
+        ],
+        "synonyms_thai": [
+          "ความจำเป็น",
+          "ความต้องการเร่งด่วน"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Support",
+    "concept_thai": "การสนับสนุน",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "help",
+        "pos": "noun/verb",
+        "thai": "ช่วย, ความช่วยเหลือ",
+        "example": "Can you help me?",
+        "example_thai": "คุณช่วยฉันได้ไหม",
+        "explanation_thai": "คำพื้นฐานที่สุด ใช้ในการขอความช่วยเหลือทั่วไป ไม่จำเป็นต้องมีความลึกซึ้ง",
+        "synonyms_en": [
+          "assist",
+          "aid"
+        ],
+        "synonyms_thai": [
+          "ช่วยเหลือ",
+          "สนับสนุน"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "support",
+        "pos": "noun/verb",
+        "thai": "สนับสนุน, ให้การหนุนใจ",
+        "example": "He supports his family financially.",
+        "example_thai": "เขาให้การสนับสนุนครอบครัวของเขาด้านการเงิน",
+        "explanation_thai": "คำที่มีความกว้างขวางมากกว่า 'help' เพราะสามารถหมายถึงการสนับสนุนทั้งทางด้านจิตใจและร่างกาย",
+        "synonyms_en": [
+          "back",
+          "sustain"
+        ],
+        "synonyms_thai": [
+          "สนับสนุน",
+          "เสริม"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "bolster",
+        "pos": "verb",
+        "thai": "เสริมแรง, เพิ่มพูน",
+        "example": "The government's new policy aims to bolster the economy.",
+        "example_thai": "นโยบายใหม่ของรัฐบาลมีวัตถุประสงค์เพื่อเสริมแรงเศรษฐกิจ",
+        "explanation_thai": "คำที่ระบุถึงการสนับสนุนอย่างแข็งแกร่งและเป้าหมาย มักใช้ในบริบทการเมืองหรือทางการ",
+        "synonyms_en": [
+          "strengthen",
+          "reinforce"
+        ],
+        "synonyms_thai": [
+          "เสริมแกร่ง",
+          "เพิ่มอำนาจ"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "buttress",
+        "pos": "verb/noun",
+        "thai": "เสริมแบบมั่นคง, เสาเสริม",
+        "example": "The empirical evidence buttresses the theoretical framework.",
+        "example_thai": "หลักฐานเชิงประจักษ์เสริมกรอบทฤษฎีอย่างมั่นคง",
+        "explanation_thai": "คำที่ใช้ในบริบทวิชาการและเป็นทางการ หมายถึงการสนับสนุนอย่างแข็งแกร่งและมั่นคงขึ้นมาอีก ในลักษณะของการก่อสร้างโครงสร้าง",
+        "synonyms_en": [
+          "prop",
+          "shore up"
+        ],
+        "synonyms_thai": [
+          "พยุงขึ้น",
+          "ตั้งเสา"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Pleasure",
+    "concept_thai": "ความสุข, ความพอใจ",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "happy",
+        "pos": "adjective",
+        "thai": "สุข, มีความสุข",
+        "example": "I am happy today.",
+        "example_thai": "ฉันสุขใจในวันนี้",
+        "explanation_thai": "คำพื้นฐานสำหรับการบ่งชี้ความรู้สึกเบิกบาน หรือความพึงพอใจโดยทั่วไป",
+        "synonyms_en": [
+          "cheerful",
+          "joyful"
+        ],
+        "synonyms_thai": [
+          "ร่าเริง",
+          "ชื่นสมใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "pleasure",
+        "pos": "noun",
+        "thai": "ความสุข, ความพอใจ",
+        "example": "She takes pleasure in reading books.",
+        "example_thai": "เธอสนุกกับการอ่านหนังสือ",
+        "explanation_thai": "คำนามที่เป็นทางการมากกว่า 'happy' ใช้เมื่อต้องการอธิบายความรู้สึกชนิดเฉพาะ โดยมีความลึกซึ้งมากขึ้น",
+        "synonyms_en": [
+          "enjoyment",
+          "satisfaction"
+        ],
+        "synonyms_thai": [
+          "ความสนุกสนาน",
+          "การติดใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "gratification",
+        "pos": "noun",
+        "thai": "ความพึงพอใจ, ความสำราญ",
+        "example": "He felt gratification after completing the difficult project.",
+        "example_thai": "เขารู้สึกพึงพอใจหลังจากเสร็จสิ้นโครงการที่ยากลำบาก",
+        "explanation_thai": "คำที่ระบุถึงความพอใจที่เกิดจากการบรรลุเป้าหมาย หรือจากความพยายาม มีความเชื่อมโยงกับความสำเร็จ",
+        "synonyms_en": [
+          "fulfillment",
+          "satisfaction"
+        ],
+        "synonyms_thai": [
+          "การตั้งใจให้สำเร็จ",
+          "ความเพิ่มพูนใจ"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "delectation",
+        "pos": "noun",
+        "thai": "ความชื่นชมใจ, ความติดใจอย่างลึกซึ้ง",
+        "example": "She savored the meal with great delectation.",
+        "example_thai": "เธอชื่นชมอาหารด้วยความติดใจอย่างลึกซึ้ง",
+        "explanation_thai": "คำที่มีความประเติบโต และบ่งบอกถึงความพอใจที่มีมากขึ้น มักใช้ในวรรณกรรมหรือการพูดแบบสูงส่ง",
+        "synonyms_en": [
+          "relish",
+          "enjoyment"
+        ],
+        "synonyms_thai": [
+          "การติดใจ",
+          "ความชื่นชมใจ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Urgency",
+    "concept_thai": "ความเร่งด่วน",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "hurry",
+        "pos": "verb/noun",
+        "thai": "รีบ, ความรีบ",
+        "example": "We need to hurry to catch the bus.",
+        "example_thai": "เราต้องรีบเพื่อให้ทันรถเมล์",
+        "explanation_thai": "คำพื้นฐาน ใช้ในการบ่งบอกความต้องการที่จะทำสิ่งใดสิ่งหนึ่งอย่างรวดเร็ว",
+        "synonyms_en": [
+          "rush",
+          "hasten"
+        ],
+        "synonyms_thai": [
+          "วิ่ง",
+          "เร่ง"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "urgent",
+        "pos": "adjective",
+        "thai": "เร่งด่วน, ต้องทำทันที",
+        "example": "This is an urgent matter that needs immediate attention.",
+        "example_thai": "นี่เป็นเรื่องเร่งด่วนที่ต้องใส่ใจอย่างทันทีทันใด",
+        "explanation_thai": "คำที่เป็นทางการมากกว่า ใช้เมื่อต้องการบ่งบอกถึงความต้องการที่มีความสำคัญและจำเป็นโดยเร่งด่วน",
+        "synonyms_en": [
+          "pressing",
+          "critical"
+        ],
+        "synonyms_thai": [
+          "ต้องใจ",
+          "สำคัญเร่งด่วน"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "imminence",
+        "pos": "noun",
+        "thai": "ความใกล้ เข้ามา, สถานการณ์ที่จะเกิดขึ้นในไม่ช้า",
+        "example": "The imminence of the deadline made everyone work faster.",
+        "example_thai": "ความใกล้เข้ามาของกำหนดส่งทำให้ทุกคนทำงานเร็วขึ้น",
+        "explanation_thai": "คำที่บ่งบอกถึงเวลาที่กำลังจะเกิดขึ้นในไม่ช้า มี sense ของการสูญเสียเวลาอยู่เบื้องหลัง",
+        "synonyms_en": [
+          "proximity",
+          "imminency"
+        ],
+        "synonyms_thai": [
+          "ใกล้เข้ามา",
+          "สัติที่จะมาถึง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Infidelity",
+    "concept_thai": "ความไม่จงรักภักดี/การหักหลัง",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "cheat",
+        "pos": "verb",
+        "thai": "โกง, หักหลัง",
+        "example": "He cheated on his girlfriend with another woman.",
+        "example_thai": "เขาหักหลังแฟนสาวของเขากับผู้หญิงอื่น",
+        "explanation_thai": "คำพื้นฐานที่สื่อความหมายการทำสิ่งที่ผิดมติรกับคู่ของตัวเอง ใช้ในบริบทประจำวัน",
+        "synonyms_en": [
+          "betray",
+          "deceive"
+        ],
+        "synonyms_thai": [
+          "ทรยศ",
+          "หลอก"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "infidelity",
+        "pos": "noun",
+        "thai": "ความไม่จงรักภักดี, การหักหลัง",
+        "example": "Her infidelity caused the breakdown of their marriage.",
+        "example_thai": "ความไม่จงรักภักดีของเธอนำไปสู่การแตกสลายของ婚姻ของพวกเขา",
+        "explanation_thai": "คำนามอย่างเป็นทางการ ใช้อธิบายการกระทำที่ละเมิดความไว้วางใจในความสัมพันธ์ โดยเฉพาะด้านความสัมพันธ์อย่างเป็นทางการ",
+        "synonyms_en": [
+          "unfaithfulness",
+          "disloyalty"
+        ],
+        "synonyms_thai": [
+          "ความไม่ซื่อสัตย์",
+          "ความไม่ภักดี"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "adultery",
+        "pos": "noun",
+        "thai": "การล่วงประเวณี, ความประพฤติชั่ว",
+        "example": "The discovery of her husband's adultery devastated her emotionally.",
+        "example_thai": "การค้นพบการล่วงประเวณีของสามีของเธอทำให้เธอทำใจแตกอย่างสิ้นหวัง",
+        "explanation_thai": "คำอย่างเป็นทางการและกฎหมายที่ใช้เมื่อพูดถึงสถานการณ์ที่ร้ายแรงมากขึ้น และมีหลักกฎหมายเกี่ยวข้อง",
+        "synonyms_en": [
+          "unfaithfulness",
+          "infidelity"
+        ],
+        "synonyms_thai": [
+          "การหักหลัง",
+          "ความไม่จงรักภักดี"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "perfidiousness",
+        "pos": "noun",
+        "thai": "การทรยศอย่างเต็มที่, การหลอกลวงอย่างเจตนา",
+        "example": "The spouse's perfidiousness manifested through calculated deception and betrayal.",
+        "example_thai": "การทรยศของคู่สมรสปรากฏให้เห็นผ่านการหลอกลวงและการทรยศที่มีแผนการ",
+        "explanation_thai": "คำระดับสูงที่ไม่เพียงอธิบายการหักหลัง แต่ยังรวมถึงความเจตนาในการทำร้ายและหลอกลวง ใช้ในบริบทวรรณกรรมหรือการวิเคราะห์ลึก",
+        "synonyms_en": [
+          "treachery",
+          "faithlessness"
+        ],
+        "synonyms_thai": [
+          "การทรยศ",
+          "ความไม่ซื่อสัตย์"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Obliviousness",
+    "concept_thai": "ความไม่รู้ตัว/ความลืมเลือน",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "forget",
+        "pos": "verb",
+        "thai": "ลืม",
+        "example": "I forgot my keys at home.",
+        "example_thai": "ฉันลืมกุญแจที่บ้าน",
+        "explanation_thai": "คำพื้นฐานที่สุด ใช้พูดถึงการไม่จำได้หรือสูญหายความทรงจำ",
+        "synonyms_en": [
+          "lose",
+          "misremember"
+        ],
+        "synonyms_thai": [
+          "สูญหาย",
+          "ไม่นึก"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "oblivious",
+        "pos": "adjective",
+        "thai": "ไม่รู้ตัว, ไม่ทราบ",
+        "example": "He was oblivious to the fact that everyone was staring at him.",
+        "example_thai": "เขาไม่รู้ตัวว่าทุกคนกำลังมองเขา",
+        "explanation_thai": "คำที่ใช้บอกว่าบุคคลไม่ระหว่างรู้ตัวหรือไม่สนใจต่อสิ่งที่เกิดขึ้นรอบตัวเขา",
+        "synonyms_en": [
+          "unaware",
+          "unconscious"
+        ],
+        "synonyms_thai": [
+          "ไม่ทราบ",
+          "ไม่มีสติ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "oblivion",
+        "pos": "noun",
+        "thai": "ความลืมเลือน, สถานะไม่รู้ตัว",
+        "example": "The old memories had faded into oblivion.",
+        "example_thai": "ความทรงจำเก่า ๆ ได้ลืมเลือนไปแล้ว",
+        "explanation_thai": "คำนามที่ใช้อธิบายสถานะของการลืมเลือนหรือหาย การเป็นที่ไม่เป็นที่จดจำ",
+        "synonyms_en": [
+          "forgetfulness",
+          "obscurity"
+        ],
+        "synonyms_thai": [
+          "การลืม",
+          "ความมืดมัว"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "obliviousness",
+        "pos": "noun",
+        "thai": "ความไม่รู้ตัว, ความปราศจากความตระหนัก",
+        "example": "Her obliviousness to the social nuances made her interactions awkward.",
+        "example_thai": "ความไม่รู้ตัวของเธอต่อความละเอียดอ่อนทางสังคมทำให้การปฏิสัมพันธ์ของเธอยุ่งเหยิง",
+        "explanation_thai": "คำระดับสูงที่เน้นสถานะของการไม่รู้ตัวเป็นลักษณะนิสัยของบุคคล ไม่เพียงแต่ตัวอย่างเดี่ยว",
+        "synonyms_en": [
+          "unawareness",
+          "unconsciousness"
+        ],
+        "synonyms_thai": [
+          "ความไม่ตระหนัก",
+          "ความเพิ่งเพลิน"
+        ]
+      }
+    ],
+    "date_added": "2026-12-12"
   }
 ]
