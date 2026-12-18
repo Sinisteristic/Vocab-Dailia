@@ -2561,5 +2561,159 @@
     "example_thai": "เคลือบโคลน",
     "source": "elden_ring.json",
     "date_added": "2026-12-12"
+  },
+  {
+    "word": "slicing",
+    "pos": "verb (gerund/present participle)",
+    "is_from_source": true,
+    "thai": "เฉือน",
+    "modern_replacement": "cutting, slashing",
+    "example": "Light of weight despite its larger size, its slicing attacks come in rapid succession.",
+    "example_thai": "ฟันเฉือนได้ต่อเนื่อง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "lamenting",
+    "pos": "verb (gerund/present participle)",
+    "is_from_source": true,
+    "thai": "เศร้าสร้อย",
+    "modern_replacement": "mourning, expressing sorrow",
+    "example": "A stone lantern carved to resemble a lamenting human head, the eyes vacantly beaming out light.",
+    "example_thai": "ตะเกียงหินรูปใบหน้าเศร้าสร้อย",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "vacantly",
+    "pos": "adverb",
+    "is_from_source": true,
+    "thai": "ปราศจากสติ",
+    "modern_replacement": "blankly, with an empty expression",
+    "example": "A stone lantern carved to resemble a lamenting human head, the eyes vacantly beaming out light.",
+    "example_thai": "ดวงตาส่องแสงเป็นประกาย",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "imparts",
+    "pos": "verb (3rd person singular)",
+    "is_from_source": true,
+    "thai": "ประทาน",
+    "modern_replacement": "gives, grants, bestows",
+    "example": "This Ash of War grants no affinity to an armament, but imparts the following skill.",
+    "example_thai": "ไม่มีคุณสมบัติที่ใส่ได้ ทักษะต่อสู้ที่ใส่ได้มีดังนี้",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "contentment",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "สุขสันต์",
+    "modern_replacement": "satisfaction, peace of mind",
+    "example": "The unusual expression somehow imparts a sense of contentment.",
+    "example_thai": "เป็นความสุขจากความผ่อนคลายเพราะมองไม่เห็นอะไรทั้งสิ้น",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "languid",
+    "pos": "adjective",
+    "is_from_source": true,
+    "thai": "เสื่อม",
+    "modern_replacement": "slow, listless, without vigor",
+    "example": "The languid ease of one who needs not sight.",
+    "example_thai": "ความผ่อนคลายเพราะมองไม่เห็น",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "uncomfortably",
+    "pos": "adverb",
+    "is_from_source": true,
+    "thai": "อึดอัด",
+    "modern_replacement": "in a way that causes discomfort",
+    "example": "Though it is uncomfortably heavy and obstructs the vision of the wearer, it provides considerable damage negation.",
+    "example_thai": "หนักจนอึดอัด",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "obstructs",
+    "pos": "verb (3rd person singular)",
+    "is_from_source": true,
+    "thai": "ขวาง",
+    "modern_replacement": "blocks, impedes",
+    "example": "Though it is uncomfortably heavy and obstructs the vision of the wearer, it provides considerable damage negation.",
+    "example_thai": "ทัศนวิสัยก็แย่",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "negation",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ลดความเสียหาย",
+    "modern_replacement": "reduction, mitigation",
+    "example": "Though it is uncomfortably heavy and obstructs the vision of the wearer, it provides considerable damage negation.",
+    "example_thai": "แต่อัตราลดความเสียหายก็สูงตามไปด้วย",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "imitate",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "เลียนแบบ",
+    "modern_replacement": "copy, mimic",
+    "example": "Crafted to imitate the woven straw hats worn in the Land of Reeds.",
+    "example_thai": "ทำเลียนแบบหมวกสานของแดนต้นกก",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "woven",
+    "pos": "adjective, verb (past participle)",
+    "is_from_source": true,
+    "thai": "สาน",
+    "modern_replacement": "interlaced, braided",
+    "example": "Crafted to imitate the woven straw hats worn in the Land of Reeds.",
+    "example_thai": "หมวกสานของแดนต้นกก",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "portends",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "ลางลักษณ์",
+    "modern_replacement": "foretells, foreshadows, suggests",
+    "example": "Thoughts on what the weapon portends are many and varied.",
+    "example_thai": "ผู้คนต่างตีความไปต่างๆ นานา",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "soared",
+    "pos": "verb",
+    "is_from_source": true,
+    "thai": "บิน",
+    "modern_replacement": "flew high, ascended",
+    "example": "Ornis succeeded in taming the divine bird and made its wings his own as he soared through the sky.",
+    "example_thai": "ว่ากันว่าออร์นิสเลี้ยงปักษาเทพจนเชื่อง / สยายปีกใหญ่โผบินไปบนท้องฟ้ากว้าง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
+  },
+  {
+    "word": "withering",
+    "pos": "verb (gerund)",
+    "is_from_source": true,
+    "thai": "สิ้นชีวิต",
+    "modern_replacement": "declining, fading, wasting away",
+    "example": "The old grave keepers are boatsmen, and continue to summon the dead even after withering away.",
+    "example_thai": "ผู้พิทักษ์สุสานโบราณเป็นคนพายเรือแม้สิ้นลมไปแล้วก็ยังเรียกหาผู้วายชนม์",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-18"
   }
 ]
