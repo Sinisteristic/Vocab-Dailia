@@ -15312,5 +15312,856 @@
       }
     ],
     "date_added": "2026-12-12"
+  },
+  {
+    "concept": "Indolence",
+    "concept_thai": "ความเกียจคร้าน",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "lazy",
+        "pos": "adjective",
+        "thai": "เกียจคร้าน, ขี้เленื่อ",
+        "example": "My brother is lazy and doesn't want to do homework.",
+        "example_thai": "พี่ชายของฉันเกียจคร้านและไม่อยากทำการบ้าน",
+        "explanation_thai": "คำพื้นฐานที่ใช้บรรยายบุคคลหรือพฤติกรรมที่ขาดแรงจูงใจในการทำกิจกรรม เหมาะกับการพูดแบบทั่วไปและไม่เป็นทางการ",
+        "synonyms_en": [
+          "idle",
+          "inactive"
+        ],
+        "synonyms_thai": [
+          "อ่อนเพลีย",
+          "ไม่ขยันขันแข็ง"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "sluggish",
+        "pos": "adjective",
+        "thai": "เคลื่อนไหวช้า, ซึ่งขาดพลัง",
+        "example": "After working all day, he felt sluggish and wanted to rest.",
+        "example_thai": "หลังจากทำงานทั้งวัน เขารู้สึกซึ่งขาดพลังและต้องการพักผ่อน",
+        "explanation_thai": "คำที่มีความหนักแน่นกว่า lazy เน้นการขาดพลังและการตอบสนองที่ช้า มักใช้บรรยายสภาพร่างกายหรือจิตใจที่เหนื่อยล้า",
+        "synonyms_en": [
+          "lethargic",
+          "torpid"
+        ],
+        "synonyms_thai": [
+          "อ่อนแอ",
+          "เนื่องจากความเหนื่อยล้า"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "indolent",
+        "pos": "adjective",
+        "thai": "ชอบไม่ทำอะไร, เกียจคร้านอย่างแท้จริง",
+        "example": "The indolent aristocrat spent his days reading in the garden.",
+        "example_thai": "ชนชั้นสูงที่เกียจคร้านใจผ่านวันของเขาอ่านหนังสือในสวน",
+        "explanation_thai": "คำที่เป็นทางการมากขึ้น เน้นลักษณะนิสัยที่เกียจคร้านอย่างตั้งใจและยั่งยืน ไม่ใช่เพียงสถานะชั่วคราว ใช้ในบริบทที่เป็นทางการและวรรณกรรม",
+        "synonyms_en": [
+          "slothful",
+          "apathetic"
+        ],
+        "synonyms_thai": [
+          "ไม่เต็มใจ",
+          "ชอบสวมสิ่งอำนวยความสะดวก"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "quiescence",
+        "pos": "noun",
+        "thai": "สภาวะหยุดนิ่ง, ความปกติสงบ",
+        "example": "His intellectual quiescence was masked by an outward appearance of contentment.",
+        "example_thai": "ความปกติสงบของสติปัญญาของเขาถูกบดบังด้วยลักษณะภายนอกที่ดูพอใจ",
+        "explanation_thai": "คำนามที่ศิลปะและวรรณกรรมมักใช้ เน้นสถานะนิ่งสงบ ไม่กระตุ้นหรือเคลื่อนไหว ใช้ในบริบทเชิงปรัชญาและวิชาการ",
+        "synonyms_en": [
+          "dormancy",
+          "inertia"
+        ],
+        "synonyms_thai": [
+          "การไม่เคลื่อนไหว",
+          "ความสงบนิ่ง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Affinity",
+    "concept_thai": "ความใกล้ชิด, ความเกี่ยวข้องกันโดยธรรมชาติ",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "liking",
+        "pos": "noun",
+        "thai": "การชอบ, การมีจิตใจอันดี",
+        "example": "She has a liking for classical music.",
+        "example_thai": "เธอชอบดนตรีคลาสสิก",
+        "explanation_thai": "คำที่เรียบง่ายและบ่งบอกความชอบหรือความพอใจที่พื้นฐาน เหมาะกับการพูดแบบทั่วไป",
+        "synonyms_en": [
+          "preference",
+          "fondness"
+        ],
+        "synonyms_thai": [
+          "การชื่นชอบ",
+          "การเลือกใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "affinity",
+        "pos": "noun",
+        "thai": "ความสัมพันธ์ธรรมชาติ, ความใกล้ชิดทางอารมณ์",
+        "example": "There is a strong affinity between the two artists' works.",
+        "example_thai": "มีความสัมพันธ์ธรรมชาติที่แข็งแกร่งระหว่างผลงานของศิลปินทั้งสองคน",
+        "explanation_thai": "คำที่ระบุถึงความเกี่ยวข้องกันตามธรรมชาติหรือความใกล้ชิดที่ลึกซึ้ง ใช้ในบริบทการเปรียบเทียบหรือการวิเคราะห์",
+        "synonyms_en": [
+          "kinship",
+          "similarity"
+        ],
+        "synonyms_thai": [
+          "ความเพศสัมพันธ์",
+          "ความเสมอกัน"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "consanguinity",
+        "pos": "noun",
+        "thai": "ความเป็นญาติ, การเกี่ยวข้องกันทางสายเลือด",
+        "example": "Despite their consanguinity, the brothers had very different values.",
+        "example_thai": "แม้จะมีความเป็นญาติกัน พี่น้องทั้งสองมีค่านิยมที่แตกต่างกันมาก",
+        "explanation_thai": "คำวิชาการและเป็นทางการสูง เน้นความเกี่ยวข้องทางสายเลือดหรือวิวัฒนาการร่วมกัน ใช้ในบริบทที่มีความเป็นทางการ",
+        "synonyms_en": [
+          "blood relation",
+          "lineage"
+        ],
+        "synonyms_thai": [
+          "ญาติโยม",
+          "สายสัญชาติ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Vindictiveness",
+    "concept_thai": "ความแค้นเกียจ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "revenge",
+        "pos": "noun",
+        "thai": "การแก้แค้น, การทำให้ได้ใจ",
+        "example": "He wanted revenge for being treated badly.",
+        "example_thai": "เขาต้องการแก้แค้นเพราะถูกปฏิบัติอย่างไม่ดี",
+        "explanation_thai": "คำพื้นฐานที่บรรยายการตอบโต้หรือทำให้ได้ใจกลับเพื่อเสริมแต่งอย่างบรรทัดฐาน ใช้ได้ทั้งในบริบทเป็นทางการและไม่เป็นทางการ",
+        "synonyms_en": [
+          "retaliation",
+          "payback"
+        ],
+        "synonyms_thai": [
+          "การตอบสนอง",
+          "การทำให้บาป"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "vengeance",
+        "pos": "noun",
+        "thai": "การแก้แค้นอย่างรุนแรง, การเอาคืน",
+        "example": "She sought vengeance against those who wronged her family.",
+        "example_thai": "เธอแสวงหาการแก้แค้นต่อผู้ที่สร้างความผิดต่อครอบครัวของเธอ",
+        "explanation_thai": "คำที่มีอารมณ์ที่เข้มข้นมากขึ้นกว่า revenge และมักใช้ในบริบทที่เจ้าหนาที่ร้ายแรงกว่า ใช้ได้ในวรรณกรรมและการพูดแบบสูงขึ้น",
+        "synonyms_en": [
+          "retribution",
+          "avenging"
+        ],
+        "synonyms_thai": [
+          "การลงโทษ",
+          "การเอาคืนอย่างแข็งกร้าว"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "vindictive",
+        "pos": "adjective",
+        "thai": "เป็นคนแค้นเกียจ, ชอบเอาคืน",
+        "example": "His vindictive nature made him hold grudges for years.",
+        "example_thai": "นิสัยแค้นเกียจของเขาทำให้เขาเก็บบัญชีรายคนมายนหลายปี",
+        "explanation_thai": "คำที่บรรยายลักษณะนิสัยหรือตัวตนของบุคคลที่มีแนวโน้มที่จะแก้แค้น ใช้ในการวิเคราะห์ตัวละครและบริบททั่วไป",
+        "synonyms_en": [
+          "spiteful",
+          "unforgiving"
+        ],
+        "synonyms_thai": [
+          "เจ้าเล่ห์",
+          "ไม่ให้อภัยได้ง่าย"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "rancor",
+        "pos": "noun",
+        "thai": "ความขยาดแขยงใจแบบลึกซึ้ง, ความเสียดสี",
+        "example": "Years of rancor between the two families finally erupted into violence.",
+        "example_thai": "ความเสียดสีที่เก็บไว้นานหลายปีระหว่างครอบครัวทั้งสองในที่สุดก็ปะทุเป็นความรุนแรง",
+        "explanation_thai": "คำที่ระบุถึงความขยาดแขยงใจที่ลึกซึ้งและยั่งยืน มักใช้ในบริบทวรรณกรรม ประวัติศาสตร์ และการวิเคราะห์ที่เป็นทางการ",
+        "synonyms_en": [
+          "bitterness",
+          "resentment"
+        ],
+        "synonyms_thai": [
+          "ความขยาดหมั่นไส้",
+          "ความไม่พอใจที่ลึกซึ้ง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Clemency",
+    "concept_thai": "ความเมตตา, ความอ่อนโยน",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "kindness",
+        "pos": "noun",
+        "thai": "ความเมตตา, ความปรารถนาดี",
+        "example": "She showed great kindness to the homeless man.",
+        "example_thai": "เธอแสดงความเมตตาอย่างยิ่งต่อชายที่ไร้บ้าน",
+        "explanation_thai": "คำพื้นฐานที่บรรยายการปฏิบัติตนอย่างเอื้ออาทรและดีต่อผู้อื่น ใช้ได้ทั่วไปและมีสอดคล้องกับสภาพการทั่วไป",
+        "synonyms_en": [
+          "compassion",
+          "benevolence"
+        ],
+        "synonyms_thai": [
+          "ความปรารถนาดี",
+          "ความอ่อนไหวใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "mercy",
+        "pos": "noun",
+        "thai": "ความเมตตา, ความอ่อนโยนในการลงโทษ",
+        "example": "The judge showed mercy and gave him a lighter sentence.",
+        "example_thai": "ผู้พิพากษาแสดงความเมตตาและให้คำสั่งลงโทษที่เบากว่า",
+        "explanation_thai": "คำที่มีความหนักแน่นกว่า kindness เน้นการปล่อยวางหรือลดการลงโทษแก่ผู้กระทำความผิด ใช้ในบริบทกฎหมายและศาสนา",
+        "synonyms_en": [
+          "leniency",
+          "compassion"
+        ],
+        "synonyms_thai": [
+          "การไม่เอาผิดอย่างเคร่งครัด",
+          "ความเห็นใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "clemency",
+        "pos": "noun",
+        "thai": "ความเมตตา, การไม่เอาผิดอย่างเคร่งครัด",
+        "example": "The governor granted clemency to the prisoner after new evidence emerged.",
+        "example_thai": "ผู้ว่าการให้การไม่เอาผิดแก่นักโทษหลังจากมีหลักฐานใหม่ปรากฏ",
+        "explanation_thai": "คำที่ใช้ในบริบทกฎหมายและการปกครอง เน้นการอภัยโทษหรือลดการลงโทษอย่างเป็นทางการ จากผู้มีอำนาจ",
+        "synonyms_en": [
+          "forgiveness",
+          "pardon"
+        ],
+        "synonyms_thai": [
+          "การอภัยโทษ",
+          "การให้อภัย"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "lenity",
+        "pos": "noun",
+        "thai": "ความอ่อนโยน, ความไม่เข้มงวด",
+        "example": "The teacher's lenity toward late assignments surprised the students.",
+        "example_thai": "ความอ่อนโยนของครูต่องานที่ส่งช้าทำให้นักเรียนประหลาดใจ",
+        "explanation_thai": "คำวิชาการและเป็นทางการ บรรยายความอ่อนโยนและการไม่เข้มงวดในการบังคับใช้กฎเกณฑ์หรือสิ่งอื่น ใช้ในบริบทที่เป็นทางการและวรรณกรรม",
+        "synonyms_en": [
+          "mildness",
+          "gentleness"
+        ],
+        "synonyms_thai": [
+          "ความอ่อนไหวใจ",
+          "ความเสียบพยั"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Temperance",
+    "concept_thai": "ความอบรม, การใช้วิจารณญาณ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "control",
+        "pos": "noun/verb",
+        "thai": "การควบคุม, การเก็บ",
+        "example": "He lost control of his emotions.",
+        "example_thai": "เขาสูญเสียการควบคุมอารมณ์ของเขา",
+        "explanation_thai": "คำพื้นฐานที่บรรยายการควบคุมหรือกำหนดทิศทาง ใช้ได้ทั่วไปและกว้างๆ",
+        "synonyms_en": [
+          "restraint",
+          "regulation"
+        ],
+        "synonyms_thai": [
+          "การการ์ด",
+          "การจำกัด"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "moderation",
+        "pos": "noun",
+        "thai": "ความพอประมาณ, การไม่เกินพอดี",
+        "example": "He drinks alcohol in moderation.",
+        "example_thai": "เขาดื่มแอลกอฮอล์อย่างพอประมาณ",
+        "explanation_thai": "คำที่บรรยายการทำสิ่งใดสิ่งหนึ่งอย่างพอเหมาะ ไม่มากเกินไป ใช้ในบริบทการให้คำแนะนำและการพูดทั่วไป",
+        "synonyms_en": [
+          "restraint",
+          "balance"
+        ],
+        "synonyms_thai": [
+          "ความพอใจ",
+          "ความสมดุล"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "temperance",
+        "pos": "noun",
+        "thai": "ความอบรม, การควบคุมตนเองอย่างเคร่งครัด",
+        "example": "She practiced temperance in both diet and social life.",
+        "example_thai": "เธอฝึกความอบรมทั้งในด้านอาหารและชีวิตสังคม",
+        "explanation_thai": "คำที่มีความหนักแน่นกว่า moderation เน้นการปฏิบัติตามคุณธรรมและควบคุมตนเองอย่างจริงจัง ใช้ในบริบทศีลธรรมและปรัชญา",
+        "synonyms_en": [
+          "abstinence",
+          "sobriety"
+        ],
+        "synonyms_thai": [
+          "การละเว้น",
+          "ความติดหัว"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "forbearance",
+        "pos": "noun",
+        "thai": "ความอดทน, ความยอมรับโดยควบคุมตนเอง",
+        "example": "His forbearance in the face of insult demonstrated his moral strength.",
+        "example_thai": "ความอดทนของเขาเมื่อเผชิญกับการหมิ่นประมาทแสดงให้เห็นถึงกำลังใจด้านคุณธรรม",
+        "explanation_thai": "คำวิชาการและเป็นทางการ บรรยายการอดทนและควบคุมตนเองอย่างแข็งแกร่งในสถานการณ์ที่ยากลำบาก ใช้ในบริบทวรรณกรรมและการวิเคราะห์ตัวละคร",
+        "synonyms_en": [
+          "patience",
+          "restraint"
+        ],
+        "synonyms_thai": [
+          "ความเพียร",
+          "ความชั่งใจ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Belligerence",
+    "concept_thai": "ความอากาศรนกระทั่งติดอาวุธ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "angry",
+        "pos": "adjective",
+        "thai": "โกรธ, โมโห",
+        "example": "He was angry when he found out the truth.",
+        "example_thai": "เขาโกรธเมื่อรู้ความจริง",
+        "explanation_thai": "คำพื้นฐานที่บรรยายอารมณ์ที่ไม่พอใจหรือโกรธ ใช้ได้ทั่วไปในสถานการณ์ส่วนตัว",
+        "synonyms_en": [
+          "upset",
+          "annoyed"
+        ],
+        "synonyms_thai": [
+          "อารมณ์เสีย",
+          "ไม่พอใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "aggressive",
+        "pos": "adjective",
+        "thai": "ก้าวร้าว, ไม่เบนออก",
+        "example": "He took an aggressive approach to the negotiation.",
+        "example_thai": "เขาใช้วิธีก้าวร้าวในการเจรจา",
+        "explanation_thai": "คำที่บรรยายพฤติกรรมหรือทัศนคติที่ก้าวร้าว และไม่ยอมให้ ใช้ในบริบทการทำงานและการแข่งขัน",
+        "synonyms_en": [
+          "forceful",
+          "hostile"
+        ],
+        "synonyms_thai": [
+          "รุนแรง",
+          "ไม่ปรองดอง"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "belligerent",
+        "pos": "adjective",
+        "thai": "ชอบสู้รัด, ก้าวร้าว",
+        "example": "His belligerent tone made everyone uncomfortable.",
+        "example_thai": "น้ำเสียงก้าวร้าวของเขาทำให้ทุกคนไม่สบายใจ",
+        "explanation_thai": "คำที่เน้นความชอบความขัดแย้งและการอากาศรน ใช้ในบริบทการทะเลาะวิวาท หรือการอภิปราย",
+        "synonyms_en": [
+          "quarrelsome",
+          "combative"
+        ],
+        "synonyms_thai": [
+          "ชอบทะเลาะ",
+          "ชอบสู้สัง"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "pugnacity",
+        "pos": "noun",
+        "thai": "นิสัยชอบต่อสู้, ความก้าวร้าว",
+        "example": "His pugnacity was both admired and feared in the boxing world.",
+        "example_thai": "นิสัยชอบต่อสู้ของเขาได้รับการชื่นชมและกลัวในวงการมวย",
+        "explanation_thai": "คำนามวิชาการที่บรรยายลักษณะนิสัยหรือโดยเนื้อแท้ของบุคคลที่ชอบต่อสู้ ใช้ในบริบทวรรณกรรมและการวิเคราะห์ตัวละคร",
+        "synonyms_en": [
+          "combativeness",
+          "aggressiveness"
+        ],
+        "synonyms_thai": [
+          "ความชอบต่อสู้",
+          "ความรุนแรง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Indecision",
+    "concept_thai": "ความลังเล",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "unsure",
+        "pos": "adjective",
+        "thai": "ไม่แน่ใจ",
+        "example": "I am unsure about which job to choose.",
+        "example_thai": "ฉันไม่แน่ใจว่าจะเลือกงานไหน",
+        "explanation_thai": "คำพื้นฐานที่ใช้บ่งชี้สภาวะความไม่มั่นใจในระดับทั่วไป เหมาะสำหรับการแสดงความสงสัยต่อสิ่งใดสิ่งหนึ่ง",
+        "synonyms_en": [
+          "uncertain",
+          "not sure"
+        ],
+        "synonyms_thai": [
+          "ไม่แน่นอน",
+          "สงสัย"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "hesitate",
+        "pos": "verb",
+        "thai": "ลังเล",
+        "example": "She hesitated before making the final decision.",
+        "example_thai": "เธอลังเลก่อนที่จะตัดสินใจสุดท้าย",
+        "explanation_thai": "แสดงการหยุดชั่วครู่ก่อนการกระทำหรือตัดสินใจ โดยมีความรู้สึกลังเล ใช้ในบริบทที่มีการดำเนินการหรือกิจกรรมที่ชัดเจนมากขึ้น",
+        "synonyms_en": [
+          "waver",
+          "pause"
+        ],
+        "synonyms_thai": [
+          "สั่นใจ",
+          "หยุด"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "vacillate",
+        "pos": "verb",
+        "thai": "ลังเลไปมา",
+        "example": "The government vacillated between two economic policies.",
+        "example_thai": "รัฐบาลลังเลไปมาระหว่างนโยบายเศรษฐกิจสองแบบ",
+        "explanation_thai": "แสดงการเปลี่ยนแปลงอย่างสำเร็จในความคิดหรือมุมมอง โดยบ่งชี้ถึงการสั่นไหวอย่างต่อเนื่อง ใช้กับสถานการณ์ที่ซับซ้อนและนามธรรมมากขึ้น",
+        "synonyms_en": [
+          "fluctuate",
+          "waver"
+        ],
+        "synonyms_thai": [
+          "สั่นไหว",
+          "ไม่แน่วแน่"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "irresolution",
+        "pos": "noun",
+        "thai": "ความไม่มีจุดยืน",
+        "example": "His irresolution in critical moments cost him the leadership position.",
+        "example_thai": "ความไม่มีจุดยืนของเขาในช่วงวิกฤตนำไปสู่การสูญเสียตำแหน่งผู้นำ",
+        "explanation_thai": "คำที่เป็นนามธรรมและเป็นทางการ บ่งชี้ถึงลักษณะหรือคุณลักษณะของการขาดสติปัญญาในการตัดสินใจ ใช้ในบริบทที่เป็นการวิจารณ์หรือวิเคราะห์ลึกซึ้ง",
+        "synonyms_en": [
+          "indecision",
+          "wavering"
+        ],
+        "synonyms_thai": [
+          "ความไม่มั่นใจ",
+          "สภาวะลังเล"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Temperament",
+    "concept_thai": "นิสัย/ธรรมชาติของคน",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "mood",
+        "pos": "noun",
+        "thai": "อารมณ์/สภาวะจิตใจ",
+        "example": "She is in a good mood today.",
+        "example_thai": "เธออยู่ในสภาวะจิตใจที่ดีวันนี้",
+        "explanation_thai": "คำพื้นฐานที่อธิบายสภาวะอารมณ์ชั่วขณะของบุคคล เป็นการบรรยายสถานะจิตใจที่เปลี่ยนแปลงได้ตามเวลา",
+        "synonyms_en": [
+          "feeling",
+          "emotional state"
+        ],
+        "synonyms_thai": [
+          "ความรู้สึก",
+          "สภาวะอารมณ์"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "temperament",
+        "pos": "noun",
+        "thai": "นิสัย/ธรรมชาติของบุคคล",
+        "example": "He has a calm temperament despite difficult situations.",
+        "example_thai": "เขามีนิสัยที่สงบสุขแม้ในสถานการณ์ที่ยากลำบาก",
+        "explanation_thai": "อธิบายลักษณะนิสัยหรือจริยธรรมที่เป็นพื้นฐานของบุคคล ซึ่งค่อนข้างคงที่และสืบทอดมาจากธรรมชาติหรือประสบการณ์ยาวนาน ต่างจาก mood ที่เปลี่ยนแปลงได้",
+        "synonyms_en": [
+          "nature",
+          "disposition",
+          "character"
+        ],
+        "synonyms_thai": [
+          "นิสัย",
+          "ลักษณะนิสัย",
+          "สภาพคุณธรรม"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "disposition",
+        "pos": "noun",
+        "thai": "นิสัย/แนวโน้มในการทำตัว",
+        "example": "Her sunny disposition makes her popular among friends.",
+        "example_thai": "นิสัยที่ร่าเริงของเธอทำให้เธอเป็นที่รักในกลุ่มเพื่อน",
+        "explanation_thai": "บรรยายแนวโน้มธรรมชาติของบุคคลในการปฏิบัติตัวและโต้ตอบกับผู้อื่น มีความหมายใกล้เคียงกับ temperament แต่มีเฉพาะเจาะจงมากขึ้นในด้านการแสดงออก",
+        "synonyms_en": [
+          "inclination",
+          "tendency"
+        ],
+        "synonyms_thai": [
+          "แนวโน้ม",
+          "ความโน้มเอียง"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "proclivity",
+        "pos": "noun",
+        "thai": "นิสัยเสน่ห์/แนวโน้มธรรมชาติ",
+        "example": "His proclivity for aggression was evident from childhood.",
+        "example_thai": "แนวโน้มธรรมชาติของเขาที่มีความรุนแรงนั้นชัดเจนนับแต่วัยเด็ก",
+        "explanation_thai": "คำที่ใช้ในระดับสูงกว่า ระบุถึงแนวโน้มเสน่ห์ของบุคคลที่เกิดจากธรรมชาติที่ลึกลงไป มักใช้เพื่ออธิบายความชอบหรือแนวโน้มที่ค่อนข้างถาวร",
+        "synonyms_en": [
+          "inclination",
+          "propensity"
+        ],
+        "synonyms_thai": [
+          "แนวโน้ม",
+          "ความชอบที่กำเนิด"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Indecisiveness",
+    "concept_thai": "การไม่สามารถตัดสินใจ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "unsure",
+        "pos": "adjective",
+        "thai": "ไม่แน่ใจ",
+        "example": "I am unsure about which option to choose.",
+        "example_thai": "ฉันไม่แน่ใจว่าควรเลือกตัวเลือกไหน",
+        "explanation_thai": "คำพื้นฐานแสดงความไม่มั่นใจในเรื่องหนึ่ง ใช้เมื่อบุคคลยังไม่มีความเห็น ความรู้ หรือความมั่นใจพอในการตัดสินใจ",
+        "synonyms_en": [
+          "uncertain",
+          "doubtful"
+        ],
+        "synonyms_thai": [
+          "ไม่แน่นอน",
+          "ลังเล"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "hesitant",
+        "pos": "adjective",
+        "thai": "ลังเล/ชักช้า",
+        "example": "She was hesitant to accept the job offer.",
+        "example_thai": "เธอลังเลในการยอมรับข้อเสนอการทำงาน",
+        "explanation_thai": "แสดงสถานะของการหยุดชั่วครั้งก่อนตัดสินใจ โดยมีความกลัว ความสงสัย หรือความวิตกกังวลบ้าง ต่างจาก unsure ที่เป็นแค่ความไม่แน่ใจ",
+        "synonyms_en": [
+          "reluctant",
+          "wavering"
+        ],
+        "synonyms_thai": [
+          "อาศัสบรรยง",
+          "ชั่นใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "vacillation",
+        "pos": "noun",
+        "thai": "การสั่นไหว/การเปลี่ยนแปลงไปมา",
+        "example": "His constant vacillation between two jobs frustrated his boss.",
+        "example_thai": "การเปลี่ยนแปลงไปมาของเขาระหว่างสองงานทำให้เจ้านายของเขารู้สึกหงุดหงิด",
+        "explanation_thai": "คำระดับสูงกว่า ที่อธิบายการสั่นไหวหรือการที่บุคคลไม่สามารถตัดสินใจได้อย่างแน่วแน่ โดยข้อม้ัวแข้มอยู่ระหว่างทางเลือกต่างๆ",
+        "synonyms_en": [
+          "wavering",
+          "oscillation"
+        ],
+        "synonyms_thai": [
+          "การเปลี่ยนแปลง",
+          "ความไม่แน่ใจ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Obedience",
+    "concept_thai": "ความเชื่อฟังและการปฏิบัติตามคำสั่ง",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "listen",
+        "pos": "verb",
+        "thai": "ฟัง/เชื่อฟัง",
+        "example": "Children should listen to their parents.",
+        "example_thai": "เด็กๆ ควรเชื่อฟังพ่อแม่ของตน",
+        "explanation_thai": "คำพื้นฐานที่สุด หมายถึงการตั้งใจรับฟังและปฏิบัติตามคำพูดหรือคำสั่ง ใช้ในบริบทที่ง่ายและธรรมชาติที่สุด",
+        "synonyms_en": [
+          "obey",
+          "heed"
+        ],
+        "synonyms_thai": [
+          "ปฏิบัติตาม",
+          "เชื่อฟัง"
+        ]
+      },
+      {
+        "cefr": "A2",
+        "word": "obey",
+        "pos": "verb",
+        "thai": "ปฏิบัติตาม/เชื่อฟัง",
+        "example": "The soldiers obeyed the general's orders.",
+        "example_thai": "ทหารต่างๆ ปฏิบัติตามคำสั่งของนายพลใหญ่",
+        "explanation_thai": "คำที่ระบุการปฏิบัติตามคำสั่งหรือหลักเกณฑ์ ใช้ได้กว้างขึ้นกว่า listen โดยเน้นการกระทำตามคำสั่งอย่างแท้จริง",
+        "synonyms_en": [
+          "comply",
+          "follow"
+        ],
+        "synonyms_thai": [
+          "ปฏิบัติตาม",
+          "เนื่องตาม"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "obedience",
+        "pos": "noun",
+        "thai": "ความเชื่อฟังและการปฏิบัติตาม",
+        "example": "The teacher demanded obedience from her students.",
+        "example_thai": "ครูผู้สอนเรียกร้องความเชื่อฟังจากนักเรียนของเธอ",
+        "explanation_thai": "คำนามที่อธิบายคุณสมบัติหรือลักษณะของการเชื่อฟังและปฏิบัติตาม เป็นการพูดถึงคุณลักษณะนิสัยหรือความเป็นไปตามนั้นเอง",
+        "synonyms_en": [
+          "compliance",
+          "submission"
+        ],
+        "synonyms_thai": [
+          "ความเชื่อฟัง",
+          "การยอมรับ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "compliance",
+        "pos": "noun",
+        "thai": "การปฏิบัติตามกฎเกณฑ์/สั่งการ",
+        "example": "Full compliance with safety regulations is mandatory.",
+        "example_thai": "การปฏิบัติตามกฎระเบียบด้านความปลอดภัยอย่างเต็มที่ถือเป็นสิ่งจำเป็น",
+        "explanation_thai": "คำที่ใช้ในบริบทที่เป็นทางการและเป็นระเบียบ โดยเน้นการปฏิบัติตามกฎเกณฑ์หรือมาตรฐานที่กำหนดไว้อย่างเต็มไป",
+        "synonyms_en": [
+          "adherence",
+          "conformity"
+        ],
+        "synonyms_thai": [
+          "การเนื่องตาม",
+          "ความสอดคล้อง"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "obsequiousness",
+        "pos": "noun",
+        "thai": "ความเชื่อฟังที่มากเกินไป/การทำตัวเพ้อเพียง",
+        "example": "His obsequiousness toward his boss was nauseating.",
+        "example_thai": "ความเชื่อฟังที่มากเกินไปของเขาต่อเจ้านายนั้นน่าขยะแขยงจริงๆ",
+        "explanation_thai": "คำระดับสูงที่บรรยายการเชื่อฟังที่มากเกินไปหรือการทำตัวอ่อนไหวต่อบุคคลที่มีอำนาจ โดยมีน้อยหน้าขอบคุณหรือถ่อมตัว",
+        "synonyms_en": [
+          "servility",
+          "obsequious behavior"
+        ],
+        "synonyms_thai": [
+          "ความทาสี",
+          "การถ่อมตัวเกินไป"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Fickleness",
+    "concept_thai": "ความเปลี่ยนแปลงง่าย/ความไม่มั่นคง",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "changeable",
+        "pos": "adjective",
+        "thai": "เปลี่ยนแปลงได้ง่าย/ไม่เสถียร",
+        "example": "The weather is very changeable in spring.",
+        "example_thai": "สภาพอากาศในฤดูใบไม้ผลินั้นเปลี่ยนแปลงได้ง่ายมาก",
+        "explanation_thai": "คำพื้นฐานแสดงความง่ายที่สิ่งใดสิ่งหนึ่งเปลี่ยนแปลง ใช้ได้กับทั้งสิ่งของและบุคคล เน้นความไม่มั่นคง",
+        "synonyms_en": [
+          "variable",
+          "unstable"
+        ],
+        "synonyms_thai": [
+          "ไม่มั่นคง",
+          "เปลี่ยนแปลง"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "fickle",
+        "pos": "adjective",
+        "thai": "เปลี่ยนใจง่าย/ไม่เสียงของฮมุกหมั่น",
+        "example": "He is fickle in his romantic relationships.",
+        "example_thai": "เขาเปลี่ยนใจง่ายในความสัมพันธ์รักของเขา",
+        "explanation_thai": "คำที่เน้นการเปลี่ยนแปลงของจิตใจ ความคิด หรือความรู้สึกของบุคคล โดยเฉพาะอย่างยิ่งในเรื่องความรักหรือความชอบ",
+        "synonyms_en": [
+          "inconstant",
+          "capricious"
+        ],
+        "synonyms_thai": [
+          "ไม่เสียงของฮมุกหมั่น",
+          "เปลี่ยนใจง่าย"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "inconstancy",
+        "pos": "noun",
+        "thai": "ความไม่มั่นคง/ความเปลี่ยนแปลง",
+        "example": "The inconstancy of his affections troubled her deeply.",
+        "example_thai": "ความไม่มั่นคงของความรักของเขาทำให้เธอรู้สึกกังวลอย่างลึกซึ้ง",
+        "explanation_thai": "คำระดับสูงที่เป็นคำนาม บรรยายความไม่มั่นคงและการเปลี่ยนแปลงไปมาของความรู้สึก ความจงรักภักดี หรือความวุฒิสารของบุคคล",
+        "synonyms_en": [
+          "fickleness",
+          "inconsistency"
+        ],
+        "synonyms_thai": [
+          "ความไม่มั่นคง",
+          "ความเปลี่ยนแปลง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Retaliation",
+    "concept_thai": "การโต้แย้ง/การตอบแทน",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "hit back",
+        "pos": "phrasal verb",
+        "thai": "ตอบโต้/โต้กลับ",
+        "example": "He decided to hit back at his critics.",
+        "example_thai": "เขาตัดสินใจที่จะโต้แย้งการวิจารณ์ของผู้วิจารณ์",
+        "explanation_thai": "คำพื้นฐานแสดงการตอบโต้หรือโต้แย้งอย่างสั้นๆ เน้นการการตอบสนองในทันที",
+        "synonyms_en": [
+          "respond",
+          "retaliate"
+        ],
+        "synonyms_thai": [
+          "ตอบสนอง",
+          "โต้แย้ง"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "retaliation",
+        "pos": "noun",
+        "thai": "การตอบแทน/การเสกโต้",
+        "example": "The retaliation for the attack was swift and severe.",
+        "example_thai": "การตอบแทนสำหรับการโจมตีนั้นรวดเร็วและรุนแรง",
+        "explanation_thai": "คำที่บรรยายการตอบแทนอันเป็นผลตอบแทนต่อการกระทำผิดของผู้อื่น มักใช้ในบริบทที่ร้ายแรงกว่า hit back",
+        "synonyms_en": [
+          "revenge",
+          "reprisal"
+        ],
+        "synonyms_thai": [
+          "การแก้แค้น",
+          "ผลตอบแทน"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "reciprocation",
+        "pos": "noun",
+        "thai": "การตอบแทนแบบสองทาง/การหมุนเวียน",
+        "example": "She expected reciprocation of her kindness.",
+        "example_thai": "เธอคาดหวังการตอบแทนสำหรับความใจดีของเธอ",
+        "explanation_thai": "คำระดับสูง บรรยายการตอบแทนที่มีลักษณะเป็นสองทางหรือการแลกเปลี่ยนซึ่งกันและกัน ไม่เน้นการแก้แค้นเท่าการให้กำ",
+        "synonyms_en": [
+          "exchange",
+          "mutual return"
+        ],
+        "synonyms_thai": [
+          "การแลกเปลี่ยน",
+          "ผลตอบแทนร่วม"
+        ]
+      }
+    ],
+    "date_added": "2026-12-18"
   }
 ]
