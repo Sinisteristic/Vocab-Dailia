@@ -1,8 +1,8 @@
 {
   "roots_cursor": 30,
-  "roots_priority_cursor": 100,
+  "roots_priority_cursor": 101,
   "archaic_cursor": 60,
-  "archaic_priority_cursor": 233,
+  "archaic_priority_cursor": 235,
   "general_cursor": 86,
-  "general_priority_cursor": 198
+  "general_priority_cursor": 200
 }
