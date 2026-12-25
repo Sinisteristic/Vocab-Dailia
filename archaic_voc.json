@@ -2715,5 +2715,137 @@
     "example_thai": "ผู้พิทักษ์สุสานโบราณเป็นคนพายเรือแม้สิ้นลมไปแล้วก็ยังเรียกหาผู้วายชนม์",
     "source": "elden_ring.json",
     "date_added": "2026-12-18"
+  },
+  {
+    "word": "impure",
+    "pos": "adjective",
+    "is_from_source": true,
+    "thai": "ความบริสุทธิ์ตํ่า",
+    "modern_replacement": "contaminated",
+    "example": "Though too impure to use as a permanent catalyst for glintstone sorcery, it's just about sufficient for crafting disposable sorcerous items.",
+    "example_thai": "ความบริสุทธิ์ตํ่าเกินกว่าจะเป็นของกายสิทธิ์ / แต่เป็นเมล็ดของคาถาแบบใช้แล้วทิ้ง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "iris",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "เยื่อนัยน์ตา",
+    "modern_replacement": "eye-part",
+    "example": "An iris that is as dark as night.",
+    "example_thai": "เยื่อนัยน์ตาดำมืดดั่งรัตติกาล",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "artifice",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "กลลวง",
+    "modern_replacement": "trick/device",
+    "example": "In the realm of shadow, this artifice was employed by the priests of the Erdtree to intensify the fears of their flock to magnificent effect.",
+    "example_thai": "บาทหลวงพฤกษาทองในดินแดนเงาทมิฬ / ใช้ปลุกปั่นความกลัวในหมู่สาวก / เป็นกลลวงที่ได้ผลดี",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "maidens",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "หญิงร่างทรง",
+    "modern_replacement": "young women",
+    "example": "Shoes worn by maidens who serve the Two Fingers.",
+    "example_thai": "รองเท้าของเหล่าหญิงร่างทรงผู้รับใช้ทวิองคุลี",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "transfigured",
+    "pos": "verb (past tense/adjective)",
+    "is_from_source": true,
+    "thai": "เปลี่ยนไป",
+    "modern_replacement": "transformed",
+    "example": "quested to find their transfigured master's cadaver surrogate",
+    "example_thai": "ต่างแสวงหาซากร่างแยกของนายผู้เปลี่ยนไปไม่เหลือเค้าเดิม",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "cadaver",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ซากร่าง",
+    "modern_replacement": "corpse",
+    "example": "quested to find their transfigured master's cadaver surrogate",
+    "example_thai": "ต่างแสวงหาซากร่างแยกของนายผู้เปลี่ยนไปไม่เหลือเค้าเดิม",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "depravity",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ตัณหาโสมม",
+    "modern_replacement": "corruption",
+    "example": "fell from lofty ambition into gluttonous depravity",
+    "example_thai": "พ่ายต่อตัณหาโสมม",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "divested",
+    "pos": "verb (past tense)",
+    "is_from_source": true,
+    "thai": "ละทิ้ง",
+    "modern_replacement": "removed, stripped off, relinquished",
+    "example": "Godfrey divested himself of kingship, becoming a simple warrior once more.",
+    "example_thai": "เขาได้ละทิ้งความเป็นราชา หวนกลับเป็นนักรบธรรมดา",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "bounty",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ของกำนล",
+    "modern_replacement": "reward, abundance, great amount",
+    "example": "Alternatively, it can be used to gain a great bounty of runes.",
+    "example_thai": "เมื่อใช้งานจะได้รับรูนมากมายท่วมท้น",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "namesake",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ชื่อดัง",
+    "modern_replacement": "person or thing with the same name",
+    "example": "The power of its namesake can be unlocked by the Finger Reader.",
+    "example_thai": "สามารถรับพลังจากความทรงจำผ่านหญิงร่างทรงองคุลี",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "monarch",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "ราชา",
+    "modern_replacement": "ruler, sovereign, king",
+    "example": "This ancient monarch is proud however, refusing to answer anyone's summons.",
+    "example_thai": "ทว่าอดีตราชาหยิ่งผยอง ไม่ตอบสนองการอัญเชิญของผู้ใด",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "word": "arches",
+    "pos": "noun",
+    "is_from_source": true,
+    "thai": "โค้ง",
+    "modern_replacement": "curved structures, bows",
+    "example": "A great cleaver of hardened putrescence affixed to an arch fashioned from human bones.",
+    "example_thai": "ขวานพร้าทำจากกระดูกมนุษย์เรียงโค้ง",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
   }
 ]
