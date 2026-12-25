@@ -2031,5 +2031,65 @@
     "explanation_thai": "ชื่อ Festering บ่งบอกถึงการสลายตัวและการติดเชื้อ โดยมาจากรากศัพท์ละติน 'festare' ซึ่งหมายถึง 'หนอง' ชื่อนี้สอดคล้องกับลักษณะของ 'Festering Bloody Finger' ซึ่งเป็นการรุกรานที่มีลักษณะเป็นพิษและการลักกระบวนการบุกรุกในเกม",
     "source": "elden_ring.json",
     "date_added": "2026-12-18"
+  },
+  {
+    "name": "Ekzykes",
+    "thai_meaning": "สัตว์ที่ย่อยสลายไป",
+    "thai_transliteration": "เอ็กซีคิส",
+    "components": [
+      {
+        "part": "Ek-",
+        "language": "Old English / Germanic",
+        "meaning_thai": "เพิ่ม, ขยาย, หรือคำนำหน้าที่ใช้กับสถานะผิดปกติ"
+      },
+      {
+        "part": "-zykes",
+        "language": "Greek (hypothetical construction)",
+        "meaning_thai": "เกี่ยวข้องกับการเสื่อมสลาย หรือสถานะที่ผิดธรรมชาติ (อาจมาจากรากศัพท์ที่หมายถึง 'การย่อยสลาย')"
+      }
+    ],
+    "explanation_thai": "ชื่อนี้ประกอบจากคำนำหน้าเยอรมัน-เจอร์แมนิก 'Ek-' (แสดงถึงการเพิ่มเติมหรือส่วนเพิ่ม) ผสมกับรูปแบบเกรก 'zykes' ที่อาจหมายถึง 'ผู้เสื่อมสลาย' หรือ 'ผู้ถูกทำให้เน่าสลาย' เหมาะกับลักษณะของมังกรตัวนี้ที่โดนความเสื่อมสลายสีแดง ทำให้กลายเป็นสัตว์ร้ายที่โรคจากความเสื่อมสลายครอบงำ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "name": "Ranah",
+    "thai_meaning": "สถานที่แห่งการร่ายรำที่ประกอบไฟ",
+    "thai_transliteration": "รานาห์",
+    "components": [
+      {
+        "part": "Ra-",
+        "language": "Sanskrit / Indo-European root",
+        "meaning_thai": "เรืองแสง, ความสว่าง, เพลิง"
+      },
+      {
+        "part": "-nah",
+        "language": "Semitic or ancient suffix",
+        "meaning_thai": "สถานที่, ห้อง, หรือที่อยู่อาศัย"
+      }
+    ],
+    "explanation_thai": "ชื่อ 'Ranah' รวมรากศัพท์สันสกฤตที่หมายถึงเพลิงหรือความสว่าง ('Ra' เหมือนใน 'Radha' หรือ 'Rajas') กับคำต่อท้ายที่อาจมาจากภาษาเซมิตีกอบ แสดงถึงสถานที่ ผลลัพธ์คือ 'สถานที่แห่งเพลิง' ซึ่งสอดคล้องกับการร่ายรำแห่งรานาห์ที่เต้นระบำด้วยเปลวไฟ",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
+  },
+  {
+    "name": "Miquella",
+    "thai_meaning": "ผู้มีจิตใจเล็กน้อยหรือบริสุทธิ์",
+    "thai_transliteration": "มิเคล่า",
+    "components": [
+      {
+        "part": "Mique-",
+        "language": "Latin / diminutive prefix",
+        "meaning_thai": "เล็กน้อย, น้อยกว่า, หรือลดน้อย"
+      },
+      {
+        "part": "-lla",
+        "language": "Latin feminine diminutive suffix",
+        "meaning_thai": "เพศหญิง, เล็กน้อย, หรือน้อยกว่า"
+      }
+    ],
+    "explanation_thai": "ชื่อ 'Miquella' สร้างจากคำนำหน้าละติน 'Mique-' (diminutive form) ที่ใช้บ่งบอกสิ่งที่เล็กน้อยหรือเยาวน์ รวมกับคำต่อท้ายหญิงละติน '-lla' ส่งผลให้ได้ความหมายรวมว่า 'ผู้เล็กน้อยที่บริสุทธิ์' เหมาะกับลักษณะของ Miquella ผู้เป็นเทพเจ้าเยาวน์ที่มีจิตสำนึกแห่งความเมตตา",
+    "source": "elden_ring.json",
+    "date_added": "2026-12-25"
   }
 ]
