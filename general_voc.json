@@ -16163,5 +16163,800 @@
       }
     ],
     "date_added": "2026-12-18"
+  },
+  {
+    "concept": "Desperation",
+    "concept_thai": "ความสิ้นหวัง",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "need",
+        "pos": "verb/noun",
+        "thai": "ต้องการอย่างเร่งด่วน",
+        "example": "She needs help right now.",
+        "example_thai": "เธอต้องการความช่วยเหลืออย่างเร่งด่วนในตอนนี้",
+        "explanation_thai": "คำพื้นฐานที่แสดงความต้องการเบื้องต้น ใช้เมื่อมีความจำเป็นแต่ยังไม่ถึงระดับที่ร้ายแรง",
+        "synonyms_en": [
+          "require",
+          "want"
+        ],
+        "synonyms_thai": [
+          "ต้องการ",
+          "เรียกร้อง"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "desperation",
+        "pos": "noun",
+        "thai": "ความสิ้นหวัง ความทำให้ไม่มีทางออก",
+        "example": "In desperation, he sold everything he owned.",
+        "example_thai": "ในความสิ้นหวัง เขาขายสิ่งของทั้งหมดที่เขาครอบครอง",
+        "explanation_thai": "คำตรงไปตรงมาที่แสดงสภาวะของการไม่มีตัวเลือกหรือทางออก ความรู้สึกของการต้องกระทำบางอย่างแม้ว่าจะมีผลลัพธ์ที่ไม่ดี",
+        "synonyms_en": [
+          "hopelessness",
+          "despair"
+        ],
+        "synonyms_thai": [
+          "ความหมดหวัง",
+          "ความท้อแท้"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "despondency",
+        "pos": "noun",
+        "thai": "ความท้อแท้ ความสูญเสียจิตใจ",
+        "example": "A wave of despondency washed over him when he heard the news.",
+        "example_thai": "ความท้อแท้ครั้งยิ่งใหญ่ท่วมท้นเขาเมื่อได้ยินข่าวสาร",
+        "explanation_thai": "คำที่มีความลึกซึ้งกว่า desperation โดยเน้นถึงสภาพจิตใจที่ตกต่ำและสูญเสียความเชื่อมั่นในอนาคต มากกว่าการต้องกระทำในโลกภายนอก",
+        "synonyms_en": [
+          "dejection",
+          "melancholy"
+        ],
+        "synonyms_thai": [
+          "ความเศร้าซึ่ม",
+          "ความหดหู่"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "exigency",
+        "pos": "noun",
+        "thai": "สภาวะฉุกเฉิน ความจำเป็นเร่งด่วนสูง",
+        "example": "The exigencies of war forced difficult moral compromises.",
+        "example_thai": "ความจำเป็นเร่งด่วนของสงครามบังคับให้ยอมรับการประนีประนอมด้านจริยธรรมที่ยากลำบาก",
+        "explanation_thai": "คำที่เป็นทางการและวรรณคดีกว่า แสดงถึงสถานการณ์ที่มีความจำเป็นหนักแน่นและโต้ง้อม โดยเน้นความกดดันจากภายนอกมากกว่าความรู้สึกภายใน",
+        "synonyms_en": [
+          "urgency",
+          "pressing need"
+        ],
+        "synonyms_thai": [
+          "ความเร่งด่วน",
+          "ความฉุกเฉิน"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Scorn",
+    "concept_thai": "การดูหมิ่น",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "laugh at",
+        "pos": "phrasal verb",
+        "thai": "เยาะเย้ย หัวเราะเยาะ",
+        "example": "The children laughed at his funny clothes.",
+        "example_thai": "เด็กๆหัวเราะเยาะเสื้อผ้าตลกของเขา",
+        "explanation_thai": "นิพจน์พื้นฐานที่แสดงการเยาะเย้ยหรือความขำขัน โดยมีความหมายเป็นนัย ไม่ใช้ในบริบทที่ร้ายแรงมากนัก",
+        "synonyms_en": [
+          "mock",
+          "ridicule"
+        ],
+        "synonyms_thai": [
+          "เยาะ",
+          "เหยียดหยามอย่างสาธารณะ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "contempt",
+        "pos": "noun",
+        "thai": "การดูถูก ความเหยียดหยาม",
+        "example": "She showed open contempt for his ideas.",
+        "example_thai": "เธอแสดงความดูถูกอย่างเปิดเผยต่อแนวคิดของเขา",
+        "explanation_thai": "คำที่เป็นทางการกว่า แสดงถึงความรู้สึกของการดูถูกและไม่เคารพ บ่อยครั้งอาจแสดงออกมาทางทัศนคติ",
+        "synonyms_en": [
+          "disdain",
+          "scorn"
+        ],
+        "synonyms_thai": [
+          "ความดูหมิ่น",
+          "ความเหยียดหยาม"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "disdain",
+        "pos": "noun/verb",
+        "thai": "การดูหมิ่นอย่างเย็นชา",
+        "example": "He disdained the poor quality of their work.",
+        "example_thai": "เขาดูหมิ่นคุณภาพต่ำของงานของพวกเขา",
+        "explanation_thai": "คำที่มีความกর้าวหน้ากว่า contempt โดยมีนัยความว่าการดูหมิ่นแบบอันโหด้านเย็นชา มักเกี่ยวข้องกับความรู้สึกของความเหนือกว่า",
+        "synonyms_en": [
+          "contempt",
+          "scorn"
+        ],
+        "synonyms_thai": [
+          "การดูถูก",
+          "การดูหมิ่นเย็นชา"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "opprobrium",
+        "pos": "noun",
+        "thai": "การนินทา การวิพากษ์วิจารณ์อย่างหนักแน่น",
+        "example": "The politician faced public opprobrium for his corrupt practices.",
+        "example_thai": "นักการเมืองต้องเผชิญกับการวิพากษ์วิจารณ์ของสาธารณชนอย่างหนักแน่นเนื่องจากการทำผิดกฎหมายของเขา",
+        "explanation_thai": "คำวรรณคดีที่เป็นทางการมากที่สุด แสดงถึงการดูหมิ่นและการนินทาจากสาธารณชนหรือสังคม ไม่ใช่แค่ความรู้สึกของบุคคลเดียว",
+        "synonyms_en": [
+          "shame",
+          "disgrace"
+        ],
+        "synonyms_thai": [
+          "ความล่าวลาว",
+          "การตำหนิ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Caprice",
+    "concept_thai": "ความเปลี่ยนแปลงอย่างฉับพลัน",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "change mind",
+        "pos": "phrasal verb",
+        "thai": "เปลี่ยนใจ",
+        "example": "She changed her mind about going to the party.",
+        "example_thai": "เธอเปลี่ยนใจเกี่ยวกับการไปงานปาร์ตี้",
+        "explanation_thai": "นิพจน์พื้นฐานที่อธิบายการเปลี่ยนแปลงใจ โดยไม่ได้บ่งบอกว่าเป็นเพราะเหตุผลใดหรือเป็นการเปลี่ยนแปลงที่กะทันหัน",
+        "synonyms_en": [
+          "reconsider",
+          "alter decision"
+        ],
+        "synonyms_thai": [
+          "พิจารณาใหม่",
+          "เปลี่ยนการตัดสินใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "whim",
+        "pos": "noun",
+        "thai": "สิ่งที่คิดขึ้นมาอย่างฉับพลัน",
+        "example": "He bought the car on a whim without thinking about it.",
+        "example_thai": "เขาซื้อรถยนต์อย่างฉับพลันโดยไม่คิดแล้วคิดเรื่อย",
+        "explanation_thai": "คำที่อธิบายการตัดสินใจหรือการกระทำที่เกิดขึ้นอย่างกะทันหัน โดยไม่ค่อยมีเหตุผลหรือการวางแผน",
+        "synonyms_en": [
+          "impulse",
+          "sudden fancy"
+        ],
+        "synonyms_thai": [
+          "อำเภอใจ",
+          "ความคิดขึ้นทันใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "caprice",
+        "pos": "noun",
+        "thai": "ความเปลี่ยนแปลงใจอย่างไม่คาดคิดและไม่สมเหตุสมผล",
+        "example": "The king's caprice meant that laws could change without warning.",
+        "example_thai": "ความเปลี่ยนแปลงใจของพระมหากษัตริย์ส่งผลให้กฎหมายสามารถเปลี่ยนแปลงโดยไม่มีคำเตือน",
+        "explanation_thai": "คำที่เป็นทางการกว่า แสดงถึงการเปลี่ยนแปลงใจอย่างไม่สมเหตุสมผล ซ้ำเติมและกะทันหัน โดยอาจส่งผลกระทบให้ผู้อื่น",
+        "synonyms_en": [
+          "whim",
+          "fickleness"
+        ],
+        "synonyms_thai": [
+          "อำเภอใจ",
+          "ความไม่เชื่อถือได้"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "arbitrariness",
+        "pos": "noun",
+        "thai": "ความเป็นอำเภอใจ การตัดสินใจโดยไม่มีเหตุผลที่ชัดเจน",
+        "example": "The arbitrariness of his decisions frustrated everyone working for him.",
+        "example_thai": "ความเป็นอำเภอใจของการตัดสินใจของเขาทำให้คนที่ทำงานให้เขาหงุดหงิด",
+        "explanation_thai": "คำที่มีความลึกซึ้งทางปรัชญา โดยอธิบายถึงธรรมชาติของการตัดสินใจที่ไม่มีพื้นฐานเหตุผลหรือหลักการที่สอดคล้องกัน",
+        "synonyms_en": [
+          "capriciousness",
+          "randomness"
+        ],
+        "synonyms_thai": [
+          "ความเลือกปฏิบัติ",
+          "ความสุ่มสี่ยม"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Vitality",
+    "concept_thai": "ชีวน์ชีวิต",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "energy",
+        "pos": "noun",
+        "thai": "พลังงาน, ความกระปรี้ปราว",
+        "example": "She has a lot of energy and enthusiasm.",
+        "example_thai": "เธอมีพลังงานและความกระตือรือร้นมากมาย",
+        "explanation_thai": "คำพื้นฐานที่แสดงความมีแรงและความกระปรี้ปราว ใช้ในบริบทการออกกำลังกายหรือความสามารถในการทำงาน",
+        "synonyms_en": [
+          "vigour",
+          "drive"
+        ],
+        "synonyms_thai": [
+          "ความเต็มไปด้วยชีวิต",
+          "ความหนักแน่น"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "liveliness",
+        "pos": "noun",
+        "thai": "ความเป็นที่มีชีวิตชีวา",
+        "example": "The lively atmosphere of the party showed great liveliness.",
+        "example_thai": "บรรยากาศที่มีชีวิตชีวาของงานปาร์ตี้แสดงความเป็นที่มีชีวิตชีวาอย่างมาก",
+        "explanation_thai": "แสดงถึงการมีความกระปรี้ปราวและการดำเนินไปด้วยความสดใส มักใช้บรรยายบรรยากาศหรือคน",
+        "synonyms_en": [
+          "vivacity",
+          "animation"
+        ],
+        "synonyms_thai": [
+          "ความร่าเรื่อง",
+          "ความสดใส"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "vitality",
+        "pos": "noun",
+        "thai": "ชีวน์ชีวิต, ความมีชีวิตชีวา",
+        "example": "Despite her age, she maintained her vitality and spirit.",
+        "example_thai": "แม้จะอายุมากแต่เธอยังคงเก็บรักษาชีวน์ชีวิตและจิตใจของเธอ",
+        "explanation_thai": "คำที่มีความหมายลึกขึ้น แสดงถึงความมีชีวิตชีวาและกำลังใจที่แท้จริงจากภายใน นอกเหนือจากพลังแบบกายภาพ",
+        "synonyms_en": [
+          "vigour",
+          "liveliness",
+          "dynamism"
+        ],
+        "synonyms_thai": [
+          "พลัง",
+          "ชีวิตชีวา"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "exuberance",
+        "pos": "noun",
+        "thai": "ความคึกคั่น, ความคล่องแคล่ว",
+        "example": "The young artist displayed exuberance in every brushstroke.",
+        "example_thai": "ศิลปินหนุ่มแสดงความคึกคั่นในทุกจังหวะการวาดภาพ",
+        "explanation_thai": "คำที่มีความหมายลึกลับมากขึ้น แสดงถึงความร่าเรื่องและความกระตือรือร้นในระดับสูง มักใช้ในบริบทศিลปะหรือความสร้างสรรค์",
+        "synonyms_en": [
+          "exultation",
+          "effervescence",
+          "enthusiasm"
+        ],
+        "synonyms_thai": [
+          "ความร่าเรื่องอย่างแรง",
+          "ความเก็บกำลังหรือมีกำลัง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Obsolescence",
+    "concept_thai": "การหลงลืมหรือความเสื่อมเก่า",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "old",
+        "pos": "adjective",
+        "thai": "เก่า",
+        "example": "My old computer doesn't work anymore.",
+        "example_thai": "คอมพิวเตอร์เก่าของฉันไม่ทำงานแล้ว",
+        "explanation_thai": "คำพื้นฐานที่แสดงสิ่งที่มีอายุมากหรือใช้มานานแล้ว ใช้ในบริบทธรรมชาติและลดเหลือเพียงอายุ",
+        "synonyms_en": [
+          "aged",
+          "ancient"
+        ],
+        "synonyms_thai": [
+          "ชรา",
+          "เก่าแก่"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "outdated",
+        "pos": "adjective",
+        "thai": "ล้าสมัย",
+        "example": "This fashion style is outdated.",
+        "example_thai": "สไตล์แฟชั่นนี้ล้าสมัย",
+        "explanation_thai": "แสดงถึงสิ่งที่ไม่เป็นที่นิยมหรือใช้กันแล้วในช่วงเวลาปัจจุบัน โดยเน้นถึงการเปลี่ยนแปลงของเวลาและแนวโน้ม",
+        "synonyms_en": [
+          "old-fashioned",
+          "out-of-date"
+        ],
+        "synonyms_thai": [
+          "ไม่ทันสมัย",
+          "ล้านิยม"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "obsolete",
+        "pos": "adjective",
+        "thai": "เสื่อมเก่า, ล้มเลิกใช้",
+        "example": "The old factory equipment has become obsolete.",
+        "example_thai": "อุปกรณ์ของโรงงานเก่าได้กลายเป็นเสื่อมเก่า",
+        "explanation_thai": "แสดงถึงสิ่งที่ไม่ใช้งานหรือไม่เกี่ยวข้องอีกต่อไป มักใช้ในบริบทเทคโนโลยีหรือกระบวนการทำงาน",
+        "synonyms_en": [
+          "defunct",
+          "disused",
+          "outworn"
+        ],
+        "synonyms_thai": [
+          "ล้มเลิก",
+          "ไม่ใช้งานแล้ว"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "obsolescence",
+        "pos": "noun",
+        "thai": "สภาวะที่เสื่อมเก่า, ความหลงลืม",
+        "example": "The planned obsolescence of smartphones encourages consumers to buy new devices.",
+        "example_thai": "การวางแผนเสื่อมเก่าของสมาร์ตโฟนส่งเสริมให้ผู้บริโภคซื้ออุปกรณ์ใหม่",
+        "explanation_thai": "คำที่มีความหมายลึกขึ้นและเป็นทางการ แสดงถึงกระบวนการหรือสภาวะที่สิ่งของกลายเป็นอพยพหรือไม่ใช้งาน มักใช้ในบริบทเศรษฐศาสตร์หรือเทคโนโลยี",
+        "synonyms_en": [
+          "disuse",
+          "desuetude",
+          "decay"
+        ],
+        "synonyms_thai": [
+          "การล้มเลิก",
+          "ความล่าช้า"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Distrust",
+    "concept_thai": "ความไม่เชื่อถือ",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "doubt",
+        "pos": "noun/verb",
+        "thai": "ความสงสัย, สงสัย",
+        "example": "I doubt his story because it doesn't make sense.",
+        "example_thai": "ฉันสงสัยเรื่องราวของเขาเพราะมันไม่สมเหตุสมผล",
+        "explanation_thai": "คำพื้นฐานแสดงความไม่แน่ใจหรือตั้งคำถามต่อสิ่งที่ได้ยิน ใช้ในบริบททั่วไปและเบื้องต้น",
+        "synonyms_en": [
+          "question",
+          "disbelieve"
+        ],
+        "synonyms_thai": [
+          "สงสัย",
+          "ตั้งคำถาม"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "distrust",
+        "pos": "noun/verb",
+        "thai": "ความไม่เชื่อถือ, ไม่เชื่อถือ",
+        "example": "She has a deep distrust of politicians after the scandal.",
+        "example_thai": "เธอมีความไม่เชื่อถือนักการเมืองเนื่องจากเรื่องอปัชญาเคราะห์",
+        "explanation_thai": "ความไม่เชื่อถือที่ลึกซึ้งยิ่งขึ้น หมายถึงการสูญเสียความไว้วางใจต่อบุคคลหรือสถาบัน ใช้ในบริบทที่มีประสบการณ์เชิงลบ",
+        "synonyms_en": [
+          "suspicion",
+          "mistrust"
+        ],
+        "synonyms_thai": [
+          "ความสงสัย",
+          "ความไม่เชื่อถือ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "suspicion",
+        "pos": "noun",
+        "thai": "ความสงสัย, ความหวาดระแวง",
+        "example": "There is a lingering suspicion that something illegal occurred.",
+        "example_thai": "มีความสงสัยที่ยังคงอยู่ว่ามีสิ่งผิดกฎหมายเกิดขึ้น",
+        "explanation_thai": "ความเชื่อที่ไม่มีหลักฐานแน่นอน แต่มีสาเหตุที่สมควรให้สงสัย ใช้เมื่อมีเหตุอันควรเชื่อว่าบางสิ่งผิดปกติ",
+        "synonyms_en": [
+          "mistrust",
+          "doubt"
+        ],
+        "synonyms_thai": [
+          "ความสงสัย",
+          "ความหวาดระแวง"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "incredulity",
+        "pos": "noun",
+        "thai": "ความไม่เชื่อ, ความไม่ยอมรับ",
+        "example": "His incredulity at the witness's testimony was evident from his skeptical expression.",
+        "example_thai": "ความไม่เชื่อของเขาต่อคำให้การของพยานนั้นชัดเจนจากการแสดงออกที่สงสัยของเขา",
+        "explanation_thai": "ความไม่เชื่อที่เป็นทางการและเข้มข้นมากขึ้น หมายถึงการปฏิเสธที่จะเชื่อสิ่งใดสิ่งหนึ่ง ใช้ในบริบทที่เป็นทางการหรือวรรณกรรม",
+        "synonyms_en": [
+          "disbelief",
+          "unbelief"
+        ],
+        "synonyms_thai": [
+          "ความไม่เชื่อ",
+          "การปฏิเสธ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Excessive indulgence",
+    "concept_thai": "ความประพฤติอย่างสูง",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "indulgence",
+        "pos": "noun",
+        "thai": "การหวนใจให้, การสนับสนุน",
+        "example": "Her parents' indulgence made her spoiled.",
+        "example_thai": "การหวนใจให้ของพ่อแม่ของเธอทำให้เธอเизбAlready",
+        "explanation_thai": "การตอบสนองต่อความปรารถนาหรือความต้องการอย่างเต็มเปี่ยม ใช้ในบริบทการเลี้ยงดูหรือการปฏิบัติตัว",
+        "synonyms_en": [
+          "gratification",
+          "satisfaction"
+        ],
+        "synonyms_thai": [
+          "การตอบสนอง",
+          "ความพอใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "self-indulgence",
+        "pos": "noun",
+        "thai": "การสนใจใจตัวเอง, ความฟุ่มเฟือย",
+        "example": "He criticized the wealthy for their self-indulgence while others starved.",
+        "example_thai": "เขาวิจารณ์คนรวยสำหรับการสนใจใจตัวเองของพวกเขาในขณะที่คนอื่นหิวโหย",
+        "explanation_thai": "การตอบสนองต่อความปรารถนาของตนเองโดยไม่คำนึงถึงหลักศีลธรรมหรือผู้อื่น ใช้ในบริบทการวิจารณ์สังคม",
+        "synonyms_en": [
+          "self-gratification",
+          "excess"
+        ],
+        "synonyms_thai": [
+          "ความฟุ่มเฟือย",
+          "ความเบียดเบียน"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "hedonism",
+        "pos": "noun",
+        "thai": "นิยมสุขนิยม, ความเสพสุข",
+        "example": "The protagonist's hedonism ultimately led to his downfall.",
+        "example_thai": "นิยมสุขนิยมของตัวละครมุ่งหลักท้ายที่สุดนำไปสู่การจมลง",
+        "explanation_thai": "ปรัชญาหรือวิธีการชีวิตที่ถือว่าความสุขและการตอบสนองความปรารถนาคือสิ่งที่สำคัญที่สุด ใช้ในบริบททางปรัชญาหรือวรรณกรรม",
+        "synonyms_en": [
+          "epicureanism",
+          "sybaritism"
+        ],
+        "synonyms_thai": [
+          "นิยมสุขนิยม",
+          "ความเสพสุข"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Decline in power",
+    "concept_thai": "การสูญเสียอำนาจ",
+    "levels": [
+      {
+        "cefr": "B1",
+        "word": "downfall",
+        "pos": "noun",
+        "thai": "การจมลง, การล้มพ่าย",
+        "example": "The corruption led to his political downfall.",
+        "example_thai": "การทุจริตนำไปสู่การจมลงทางการเมืองของเขา",
+        "explanation_thai": "การสูญเสียสถานะหรืออำนาจอย่างกระทันหัน ใช้ในบริบทการเมืองหรือส่วนตัว",
+        "synonyms_en": [
+          "fall",
+          "ruin"
+        ],
+        "synonyms_thai": [
+          "การล้มพ่าย",
+          "ความพินาศ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "debacle",
+        "pos": "noun",
+        "thai": "การสูญเสียครั้งยิ่งใหญ่, การวิปโยค",
+        "example": "The military debacle shocked the entire nation.",
+        "example_thai": "การวิปโยคทางทหารทำให้ประเทศทั้งประเทศตกใจ",
+        "explanation_thai": "การพ่ายแพ้หรือความล้มเหลวครั้งยิ่งใหญ่โดยเฉพาะในการทหารหรือการเมือง ใช้ในบริบทที่มีการสูญเสียครั้งใหญ่",
+        "synonyms_en": [
+          "disaster",
+          "collapse"
+        ],
+        "synonyms_thai": [
+          "วิปโยค",
+          "ภัยวิบัติ"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "declension",
+        "pos": "noun",
+        "thai": "การจำหน่ายหรือการเสื่อมลง, การลดทุกข์",
+        "example": "The empire experienced a slow declension over centuries.",
+        "example_thai": "จักรวรรดิประสบการณ์การจำหน่ายอย่างช้าๆในช่วงศตวรรษ",
+        "explanation_thai": "กระบวนการสูญเสียอำนาจหรือสถานะอย่างค่อยเป็นค่อยไป ใช้ในบริบทประวัติศาสตร์หรือวรรณกรรม",
+        "synonyms_en": [
+          "decline",
+          "degeneration"
+        ],
+        "synonyms_thai": [
+          "การเสื่อมลง",
+          "ความจำหน่าย"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Sudden shock",
+    "concept_thai": "ความตกใจ",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "shock",
+        "pos": "noun/verb",
+        "thai": "ความตกใจ, ตกใจ",
+        "example": "She was in shock when she heard the bad news.",
+        "example_thai": "เธออยู่ในสถานะตกใจเมื่อเธอได้ยินข่าวแย่",
+        "explanation_thai": "ความรู้สึกตกใจที่ทำให้เกิดปฏิกิริยาทางกายภาพหรือจิตใจ ใช้ในบริบทประจำวัน",
+        "synonyms_en": [
+          "surprise",
+          "jolt"
+        ],
+        "synonyms_thai": [
+          "ความประหลาดใจ",
+          "การทำให้ตกใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "astonishment",
+        "pos": "noun",
+        "thai": "ความประหลาดใจ, ความว้าว",
+        "example": "He looked at her with astonishment when she announced her engagement.",
+        "example_thai": "เขามองหล่อมของเธอด้วยความประหลาดใจเมื่อเธอประกาศการหมั้นหมายของเธอ",
+        "explanation_thai": "ความประหลาดใจที่ลึกซึ้งเนื่องจากสิ่งที่ไม่คาดคิด ใช้เมื่อต้องการแสดงความประหลาดใจที่เข้มข้นมากขึ้น",
+        "synonyms_en": [
+          "amazement",
+          "surprise"
+        ],
+        "synonyms_thai": [
+          "ความว้าว",
+          "ความประหลาดใจ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "consternation",
+        "pos": "noun",
+        "thai": "ความตกใจและกังวล, ความกล่าวไม่ว่า",
+        "example": "The news of the layoffs filled the office with consternation.",
+        "example_thai": "ข่าวการปลดออกจากงานเต็มไปด้วยความกล่าวไม่ว่าของสำนักงาน",
+        "explanation_thai": "ความตกใจที่มาพร้อมกับความกังวลหรือความหวาดกลัว ใช้เมื่อสิ่งที่ตกใจนั้นมีผลเสียต่อบุคคล",
+        "synonyms_en": [
+          "dismay",
+          "alarm"
+        ],
+        "synonyms_thai": [
+          "ความกล่าวไม่ว่า",
+          "ความกังวล"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "stupefaction",
+        "pos": "noun",
+        "thai": "ความตกใจจนตัวแข็ง, การหิน",
+        "example": "The revelation of his betrayal left her in a state of stupefaction.",
+        "example_thai": "การเปิดเผยการ背背叛ของเขาทำให้เธออยู่ในสถานะตกใจจนตัวแข็ง",
+        "explanation_thai": "ความตกใจที่รุนแรงจนถึงขั้นทำให้คนนั้นสูญเสียสติหรือความสามารถในการคิด ใช้ในบริบทวรรณกรรมหรือการบรรยายเหตุการณ์ที่รุนแรง",
+        "synonyms_en": [
+          "amazement",
+          "astonishment"
+        ],
+        "synonyms_thai": [
+          "ความตกใจ",
+          "การทึ่ม"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Extreme anger",
+    "concept_thai": "ความโกรธสุดขั้ว",
+    "levels": [
+      {
+        "cefr": "A1",
+        "word": "angry",
+        "pos": "adjective",
+        "thai": "โกรธ, คุ้นโกรธ",
+        "example": "She was angry at him for being late.",
+        "example_thai": "เธอโกรธเขาที่มาสายเวลา",
+        "explanation_thai": "คำพื้นฐานแสดงความโกรธเบื้องต้น ใช้ในสถานการณ์ประจำวัน",
+        "synonyms_en": [
+          "mad",
+          "upset"
+        ],
+        "synonyms_thai": [
+          "โกรธ",
+          "เสียใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "fury",
+        "pos": "noun",
+        "thai": "ความโกรธจัง, ความรุนแรง",
+        "example": "He spoke in a fury about the injustice.",
+        "example_thai": "เขาพูดด้วยความโกรธจังเกี่ยวกับการไม่ยุติธรรม",
+        "explanation_thai": "ความโกรธที่รุนแรงและหัวเสบียง ใช้เมื่อต้องการแสดงความโกรธที่ลึกซึ้งยิ่งขึ้น",
+        "synonyms_en": [
+          "rage",
+          "wrath"
+        ],
+        "synonyms_thai": [
+          "ความโกรธจัง",
+          "ความราคาญ"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "indignation",
+        "pos": "noun",
+        "thai": "ความโกรธที่ยุติธรรม, ความไม่พอใจที่เข้มข้น",
+        "example": "She felt moral indignation at the abuse of human rights.",
+        "example_thai": "เธอรู้สึกโกรธที่ยุติธรรมต่อการละเมิดสิทธิมนุษยชน",
+        "explanation_thai": "ความโกรธที่เกิดจากความรู้สึกว่ามีการกระทำที่ไม่ถูกต้องหรือไม่ยุติธรรม ใช้เมื่อต้องการแสดงความโกรธที่มีหลักการ",
+        "synonyms_en": [
+          "resentment",
+          "righteous anger"
+        ],
+        "synonyms_thai": [
+          "ความไม่พอใจ",
+          "ความโกรธที่เข้มข้น"
+        ]
+      },
+      {
+        "cefr": "C1",
+        "word": "apoplexy",
+        "pos": "noun",
+        "thai": "ความโกรธจนท่าทีเปลี่ยน, ความโกรธจากใจ",
+        "example": "He was seized with apoplexy upon hearing the outrageous news.",
+        "example_thai": "เขาถูกครอบงำด้วยความโกรธจากใจเมื่อได้ยินข่าวที่ร้ายแรง",
+        "explanation_thai": "ความโกรธที่รุนแรงจนถึงขั้นอาจก่อให้เกิดการเปลี่ยนแปลงทางกายภาพ ใช้ในบริบทวรรณกรรมหรือการบรรยายที่เน้นย้ำ",
+        "synonyms_en": [
+          "rage",
+          "fury"
+        ],
+        "synonyms_thai": [
+          "ความโกรธอย่างสุดขั้ว",
+          "ความคิดเคือง"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
+  },
+  {
+    "concept": "Excessive pride",
+    "concept_thai": "ความหยิ่ง",
+    "levels": [
+      {
+        "cefr": "A2",
+        "word": "proud",
+        "pos": "adjective",
+        "thai": "ภูมิใจ, หยิ่ง",
+        "example": "He was proud of his achievement.",
+        "example_thai": "เขาภูมิใจในความสำเร็จของเขา",
+        "explanation_thai": "คำพื้นฐานแสดงความรู้สึกพึงพอใจต่อบางสิ่งบางอย่าง ใช้ในสถานการณ์ประจำวัน",
+        "synonyms_en": [
+          "satisfied",
+          "pleased"
+        ],
+        "synonyms_thai": [
+          "ภูมิใจ",
+          "พอใจ"
+        ]
+      },
+      {
+        "cefr": "B1",
+        "word": "conceit",
+        "pos": "noun",
+        "thai": "ความเห็นแต่กำเนิด, ความโม้ / ความเกิด",
+        "example": "His conceit prevented him from asking for help.",
+        "example_thai": "ความเห็นแต่กำเนิดของเขาป้องกันไม่ให้เขาขอความช่วยเหลือ",
+        "explanation_thai": "ความภูมิใจที่มากเกินไปและไม่สมควร ใช้เมื่อต้องการแสดงความหยิ่งอย่างติเตียน",
+        "synonyms_en": [
+          "vanity",
+          "arrogance"
+        ],
+        "synonyms_thai": [
+          "ความเห็นแต่กำเนิด",
+          "ความหยิ่ง"
+        ]
+      },
+      {
+        "cefr": "B2",
+        "word": "hubris",
+        "pos": "noun",
+        "thai": "ความเกินตัว, ความผิดหวังจากความหยิ่ง",
+        "example": "The leader's hubris led to the downfall of his nation.",
+        "example_thai": "ความเกินตัวของผู้นำนำไปสู่การจมลงของประเทศของเขา",
+        "explanation_thai": "ความหยิ่งที่โดยมาจากความเชื่อว่าตนเองเหนือกว่าธรรมชาติหรือกฎหมาย ใช้ในบริบทกรีกโบราณหรือวรรณกรรม",
+        "synonyms_en": [
+          "arrogance",
+          "excessive pride"
+        ],
+        "synonyms_thai": [
+          "ความหยิ่ง",
+          "ความเหินหลัง"
+        ]
+      },
+      {
+        "cefr": "C2",
+        "word": "megalomania",
+        "pos": "noun",
+        "thai": "ความประมาณตัวเองสูงมาก, โรคหวาดระแวงและเห็นตัวเองใหญ่",
+        "example": "The dictator's megalomania manifested in grandiose building projects.",
+        "example_thai": "โรคหวาดระแวงและเห็นตัวเองใหญ่ของผู้ทำให้ทรราชการปรากฏในโครงการสร้างสรรค์ที่ยิ่งใหญ่",
+        "explanation_thai": "ความหยิ่งที่มีลักษณะทางจิตเวชและเกี่ยวข้องกับความเชื่อว่าตนเองมีอำนาจและสำคัญสูงสุด ใช้ในบริบทการวิชาการหรือจิตวิทยา",
+        "synonyms_en": [
+          "grandiosity",
+          "delusion of grandeur"
+        ],
+        "synonyms_thai": [
+          "ความเห็นตัวเองใหญ่",
+          "ความมหัศจรรย์ใจ"
+        ]
+      }
+    ],
+    "date_added": "2026-12-25"
   }
 ]
